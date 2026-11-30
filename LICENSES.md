@@ -179,3 +179,11 @@
 - 许可标记：`CC-BY-NC-SA-4.0`（因基于 ZipZipPipe 的 CC BY-NC-SA 4.0 原画二创，按上游许可作署名、非商业、相同方式共享；投稿者另声明仅个人使用，本仓库仅作非商业归档分发，不额外授权）。
 - 维护说明：投稿 ZIP 含 27 张 512×512 透明底 WebP（1,611,840 bytes 图片，ZIP 1,636,523 bytes），按投稿原始字节收录，仅重建 index.db / manifest 与预览（发布 ZIP 1,637,605 bytes，sha256 `9356daabc5bfa461a7d9c72178c1e4e87abd3b8da916da4e8a36476b20bfc16c`）。短名、caption、关键词与 useWhen 按画面整理；情绪标签沿用投稿分类，仅将「优雅宕机」由 `fool`（插件归入 angry 桶）调整为 `confused` 并同步移动索引路径。与本地参考语料 2,874 张（仓库 20 个图库预览、各源包与内置 24 张）逐字节 + dHash 比对，无重复；包内最近 dHash 4~8 均为同角色不同表情，逐张目检确认不重复。
 - 说明：如投稿者能补充 ZipZipPipe 原画的 pixiv 链接与授权说明，我们会同步更新署名；原作者或权利人如不希望作品在此分发，可提 issue 要求下架。
+
+## krea2-dafeiyu-chibi
+
+- 名称：Krea2大肥鱼·Q版日常
+- 维护与制作：[yyh-001](https://github.com/yyh-001)
+- 上游与创作方式：使用本地部署的 Krea 2 Turbo + 4 个二次元风格 LoRA 生成（无字纯表情版），角色设定基于蓝发鲸鱼女仆（大肥鱼）二创形象。
+- 许可标记：`CC-BY-NC-SA-4.0`（署名、非商业、相同方式共享）。
+- 维护说明：含 20 张 1024×1024 纯白底高清 JPG（ZIP 4,249,016 bytes，sha256 `5e9814460475b94a85025124167e5d624f803252b0f08fa1bead43f874a85ddc`），内置 `manifest.json` 与完整 `index.db`（SHA-1、中文 caption 与搜索关键词）。
