@@ -196,3 +196,31 @@
 - 许可标记：`CC-BY-NC-SA-4.0`（署名、非商业、相同方式共享）。
 - 维护说明：含 25 张 768×768 纯白底无文字贴纸 JPG，覆盖全部六大情绪桶（angry 5 张，happy / sad / shy / confused / daily 各 4 张）。保留投稿图片原始字节，使用 `scripts/build-pack.mjs --denoise --enrich` 清洗全库高频模板词（`双子星`/`gemini`）并升级为 Schema v2（含 25/25 `use_when` 场景词），发布 ZIP 4,731,350 bytes，sha256 `05457e9ca0a27c26255ff4971b619bf872c9ff10337f8cc8c79af58c3aad8d53`。
 - 说明：权利人如不希望作品在此分发，可提 issue 要求下架。
+
+## 2026-12 Schema v2 检索优化批量维护记录
+
+为配合 `dsh-meme >= 0.2.0` 的 L1–L4 混合检索能力，以下 21 个存量归档图库在不改动任何原始图片字节的前提下，统一使用 `scripts/build-pack.mjs --denoise --enrich` 清洗高频模板关键词并将 `index.db` 升级至 Schema v2（写入全量 `use_when` 场景词与 `ocr_text` 图上文字），各图库署名与许可条款均保持不变：
+
+| 图库 ID | 版本 | 数量 | 清洗条数 | 新 ZIP SHA-256（前 12 位） |
+| --- | --- | ---: | ---: | --- |
+| `official-001` | 1.0.0 → 1.0.1 | 92 | 57 | `046faea098fb…` |
+| `dafeiyu-001` | 1.3.0 → 1.3.1 | 24 | 24 | `4c3c969ab0d4…` |
+| `dafeiyu-learned` | 1.1.1 → 1.1.2 | 31 | 0 | `d43d65d8c477…` |
+| `whale-girl-emoji` | 1.0.0 → 1.0.1 | 91 | 0 | `36d9ca638c98…` |
+| `maid-emoji` | 1.0.0 → 1.0.1 | 47 | 36 | `8d62d64a0ef2…` |
+| `pack-mvc2p5cv` | 1.0.0 → 1.0.1 | 18 | 0 | `5744f169c228…` |
+| `paopao-whale-girl` | 1.0.0 → 1.0.1 | 55 | 14 | `1185a2b6c87c…` |
+| `paopao-short` | 1.0.0 → 1.0.1 | 45 | 8 | `2eec9f342d8d…` |
+| `deepseek-chan-emotes` | 1.0.1 → 1.0.2 | 161 | 0 | `24c6c8f69bc7…` |
+| `deepseek-maojing` | 1.0.0 → 1.0.1 | 64 | 64 | `6152659cf3c3…` |
+| `dafeiyu-2-emotes` | 1.0.0 → 1.0.1 | 239 | 239 | `2d8be038138b…` |
+| `dafeiyu-blue-emotes` | 1.0.1 → 1.0.2 | 157 | 157 | `ac342abff8aa…` |
+| `paopao-eyi` | 1.0.0 → 1.0.1 | 20 | 20 | `f36b47c643d0…` |
+| `yu-001` | 1.1.0 → 1.1.1 | 16 | 16 | `f5b639bbc4b5…` |
+| `dafeiyu-emoji` | 1.0.0 → 1.0.1 | 9 | 9 | `a4c5eaa9f586…` |
+| `kupia-001` | 1.0.0 → 1.0.1 | 11 | 11 | `477e39bd64d8…` |
+| `debilun-001` | 1.0.0 → 1.0.1 | 14 | 14 | `3b1272b29ec8…` |
+| `wojingjing-001` | 1.0.0 → 1.0.1 | 46 | 46 | `76efb368cd5d…` |
+| `whale-girl-chibi` | 1.0.0 → 1.0.1 | 15 | 15 | `bc1f14c0f916…` |
+| `pack-mwlrubqa` | 1.0.0 → 1.0.1 | 27 | 27 | `07b7b7b4b927…` |
+| `krea2-dafeiyu-chibi` | 1.0.0 → 1.0.1 | 20 | 20 | `355361a69047…` |

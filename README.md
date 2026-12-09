@@ -8,28 +8,28 @@
 
 | 图库 | 版本 | 数量 | 许可 | 下载 |
 | --- | --- | ---: | --- | --- |
-| 官方表情包1号 | 1.0.0 | 92 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/official-001-v1.0.0/official-001-v1.0.0.zip) |
-| 大肥鱼 | 1.3.0 | 24 张 | personal | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/dafeiyu-001-v1.3.0/dafeiyu-001-v1.3.0.zip) |
-| 大肥鱼·学图 | 1.1.1 | 31 张 | personal | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/dafeiyu-learned-v1.1.1/dafeiyu-learned-v1.1.1.zip) |
-| 鲸鱼娘表情包 | 1.0.0 | 91 张 | noncommercial-fan | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/whale-girl-emoji-v1.0.0/whale-girl-emoji-v1.0.0.zip) |
+| 官方表情包1号 | 1.0.1 | 92 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/official-001-v1.0.1/official-001-v1.0.1.zip) |
+| 大肥鱼 | 1.3.1 | 24 张 | personal | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/dafeiyu-001-v1.3.1/dafeiyu-001-v1.3.1.zip) |
+| 大肥鱼·学图 | 1.1.2 | 31 张 | personal | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/dafeiyu-learned-v1.1.2/dafeiyu-learned-v1.1.2.zip) |
+| 鲸鱼娘表情包 | 1.0.1 | 91 张 | noncommercial-fan | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/whale-girl-emoji-v1.0.1/whale-girl-emoji-v1.0.1.zip) |
 | DeepSeek酱语录 | 1.0.2 | 128 张 | noncommercial-fan | [上游仓库](https://github.com/the-beating-light-of-the-nail/deepseek-chan-meme-pack)（安装时从作者 CDN 热链下载） |
-| 女仆表情包 | 1.0.0 | 47 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/maid-emoji-v1.0.0/maid-emoji-v1.0.0.zip) |
-| GPT生大肥鱼 | 1.0.0 | 18 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/pack-mvc2p5cv-v1.0.0/pack-mvc2p5cv-v1.0.0.zip) |
-| 泡泡表情包 | 1.0.0 | 55 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/paopao-whale-girl-v1.0.0/paopao-whale-girl-v1.0.0.zip) |
-| 短发鲸鱼娘泡泡表情包 | 1.0.0 | 45 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/paopao-short-v1.0.0/paopao-short-v1.0.0.zip) |
-| DeepSeek娘动态表情包 | 1.0.1 | 161 张 | noncommercial-fan | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/deepseek-chan-emotes-v1.0.1/deepseek-chan-emotes-v1.0.1.zip)（256px 转码，整帧/无全局调色板，88.3MB，原包见[上游](https://github.com/BrickAZ/deepseek-chan-emotes)） |
-| 猫鲸表情包 | 1.0.0 | 64 张 | CC0-1.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/deepseek-maojing-v1.0.0/deepseek-maojing-v1.0.0.zip)（上游专题 65 件，去重 1 件） |
-| 大肥鱼2.0 动态表情包 | 1.0.0 | 239 张 | noncommercial-fan | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/dafeiyu-2-emotes-v1.0.0/dafeiyu-2-emotes-v1.0.0.zip)（300px/16fps，162.8MB，需 dsh-meme ≥0.1.69） |
-| 蓝色大肥鱼动态表情包 | 1.0.1 | 157 张 | noncommercial-fan | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/dafeiyu-blue-emotes-v1.0.1/dafeiyu-blue-emotes-v1.0.1.zip)（原包 500px/50fps，转码 400px/15fps 整帧，135.6MB，需 dsh-meme ≥0.1.69） |
-| 傲娇恶役鲸鱼表情包 | 1.0.0 | 20 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/paopao-eyi-v1.0.0/paopao-eyi-v1.0.0.zip)（512px 透明底 PNG，6.2MB） |
-| 鱼·Q版 | 1.1.0 | 16 张 | personal | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/yu-001-v1.1.0/yu-001-v1.1.0.zip)（12 静态 + 4 动态 GIF，480px 白底） |
-| 大肥鱼·鲸鱼女仆 | 1.0.0 | 9 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/dafeiyu-emoji-v1.0.0/dafeiyu-emoji-v1.0.0.zip)（1024px 白底 JPG，5.1MB） |
-| 库皮亚表情包 | 1.0.0 | 11 张 | personal | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/kupia-001-v1.0.0/kupia-001-v1.0.0.zip)（383px 透明底 PNG，110.9KB） |
-| 德比伦表情包 | 1.0.0 | 14 张 | personal | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/debilun-001-v1.0.0/debilun-001-v1.0.0.zip)（383px 透明底 PNG，406.3KB） |
-| 喔鲸鲸 | 1.0.0 | 46 张 | personal | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/wojingjing-001-v1.0.0/wojingjing-001-v1.0.0.zip)（500px 白底 PNG，6.1MB） |
-| 鲸鱼娘·Q版全身 | 1.0.0 | 15 张 | personal | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/whale-girl-chibi-v1.0.0/whale-girl-chibi-v1.0.0.zip)（500px 透明底 PNG，3.3MB） |
-| AI娘化表情包 | 1.0.0 | 27 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/pack-mwlrubqa-v1.0.0/pack-mwlrubqa-v1.0.0.zip)（512px 透明底 WebP，1.6MB） |
-| Krea2大肥鱼·Q版日常 | 1.0.0 | 20 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/krea2-dafeiyu-chibi-v1.0.0/krea2-dafeiyu-chibi-v1.0.0.zip)（1024px 白底 JPG，4.1MB） |
+| 女仆表情包 | 1.0.1 | 47 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/maid-emoji-v1.0.1/maid-emoji-v1.0.1.zip) |
+| GPT生大肥鱼 | 1.0.1 | 18 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/pack-mvc2p5cv-v1.0.1/pack-mvc2p5cv-v1.0.1.zip) |
+| 泡泡表情包 | 1.0.1 | 55 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/paopao-whale-girl-v1.0.1/paopao-whale-girl-v1.0.1.zip) |
+| 短发鲸鱼娘泡泡表情包 | 1.0.1 | 45 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/paopao-short-v1.0.1/paopao-short-v1.0.1.zip) |
+| DeepSeek娘动态表情包 | 1.0.2 | 161 张 | noncommercial-fan | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/deepseek-chan-emotes-v1.0.2/deepseek-chan-emotes-v1.0.2.zip)（256px 转码，整帧/无全局调色板，88.3MB，原包见[上游](https://github.com/BrickAZ/deepseek-chan-emotes)） |
+| 猫鲸表情包 | 1.0.1 | 64 张 | CC0-1.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/deepseek-maojing-v1.0.1/deepseek-maojing-v1.0.1.zip)（上游专题 65 件，去重 1 件） |
+| 大肥鱼2.0 动态表情包 | 1.0.1 | 239 张 | noncommercial-fan | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/dafeiyu-2-emotes-v1.0.1/dafeiyu-2-emotes-v1.0.1.zip)（300px/16fps，162.8MB，需 dsh-meme ≥0.1.69） |
+| 蓝色大肥鱼动态表情包 | 1.0.2 | 157 张 | noncommercial-fan | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/dafeiyu-blue-emotes-v1.0.2/dafeiyu-blue-emotes-v1.0.2.zip)（原包 500px/50fps，转码 400px/15fps 整帧，135.6MB，需 dsh-meme ≥0.1.69） |
+| 傲娇恶役鲸鱼表情包 | 1.0.1 | 20 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/paopao-eyi-v1.0.1/paopao-eyi-v1.0.1.zip)（512px 透明底 PNG，6.2MB） |
+| 鱼·Q版 | 1.1.1 | 16 张 | personal | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/yu-001-v1.1.1/yu-001-v1.1.1.zip)（12 静态 + 4 动态 GIF，480px 白底） |
+| 大肥鱼·鲸鱼女仆 | 1.0.1 | 9 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/dafeiyu-emoji-v1.0.1/dafeiyu-emoji-v1.0.1.zip)（1024px 白底 JPG，5.1MB） |
+| 库皮亚表情包 | 1.0.1 | 11 张 | personal | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/kupia-001-v1.0.1/kupia-001-v1.0.1.zip)（383px 透明底 PNG，110.9KB） |
+| 德比伦表情包 | 1.0.1 | 14 张 | personal | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/debilun-001-v1.0.1/debilun-001-v1.0.1.zip)（383px 透明底 PNG，406.3KB） |
+| 喔鲸鲸 | 1.0.1 | 46 张 | personal | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/wojingjing-001-v1.0.1/wojingjing-001-v1.0.1.zip)（500px 白底 PNG，6.1MB） |
+| 鲸鱼娘·Q版全身 | 1.0.1 | 15 张 | personal | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/whale-girl-chibi-v1.0.1/whale-girl-chibi-v1.0.1.zip)（500px 透明底 PNG，3.3MB） |
+| AI娘化表情包 | 1.0.1 | 27 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/pack-mwlrubqa-v1.0.1/pack-mwlrubqa-v1.0.1.zip)（512px 透明底 WebP，1.6MB） |
+| Krea2大肥鱼·Q版日常 | 1.0.1 | 20 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/krea2-dafeiyu-chibi-v1.0.1/krea2-dafeiyu-chibi-v1.0.1.zip)（1024px 白底 JPG，4.1MB） |
 | 双子星娘·Q版 | 1.0.0 | 25 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/gemini-chibi-v1.0.0/gemini-chibi-v1.0.0.zip)（768px 白底 JPG，4.5MB） |
 
 ## 导入方法
