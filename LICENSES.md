@@ -187,3 +187,12 @@
 - 上游与创作方式：使用本地部署的 Krea 2 Turbo + 4 个二次元风格 LoRA 生成（无字纯表情版），角色设定基于蓝发鲸鱼女仆（大肥鱼）二创形象。
 - 许可标记：`CC-BY-NC-SA-4.0`（署名、非商业、相同方式共享）。
 - 维护说明：含 20 张 1024×1024 纯白底高清 JPG（ZIP 4,249,016 bytes，sha256 `5e9814460475b94a85025124167e5d624f803252b0f08fa1bead43f874a85ddc`），内置 `manifest.json` 与完整 `index.db`（SHA-1、中文 caption 与搜索关键词）。
+
+## gemini-chibi
+
+- 名称：双子星娘·Q版
+- 投稿与署名：[sch246](https://github.com/sch246)（[issue #20](https://github.com/yyh-001/dsh-meme-packs/issues/20)）
+- 上游与创作方式：由 gpt-image AI 辅助绘制；角色设定参考社区画师 **ZipZipPipe** 创作的[猫耳双子星娘二创形象](https://www.bilibili.com/opus/1233069202138464289)（非 Google 官方角色）。投稿者已于 2026-12-08 通过 B 站私信取得原设定作者同意非商业开源共享并按 CC-BY-NC-SA-4.0 标注。
+- 许可标记：`CC-BY-NC-SA-4.0`（署名、非商业、相同方式共享）。
+- 维护说明：含 25 张 768×768 纯白底无文字贴纸 JPG，覆盖全部六大情绪桶（angry 5 张，happy / sad / shy / confused / daily 各 4 张）。保留投稿图片原始字节，使用 `scripts/build-pack.mjs --denoise --enrich` 清洗全库高频模板词（`双子星`/`gemini`）并升级为 Schema v2（含 25/25 `use_when` 场景词），发布 ZIP 4,731,350 bytes，sha256 `05457e9ca0a27c26255ff4971b619bf872c9ff10337f8cc8c79af58c3aad8d53`。
+- 说明：权利人如不希望作品在此分发，可提 issue 要求下架。

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T04:05:25Z",
+  "updatedAt": "2026-12-09T04:00:00Z",
   "packs": [
     {
       "id": "official-001",
@@ -1100,6 +1100,57 @@
         "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/krea2-dafeiyu-chibi/%E6%92%92%E8%8A%B1%E5%BA%86%E7%A5%9D.jpg",
         "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/krea2-dafeiyu-chibi/%E8%BE%BE%E5%92%A9%E6%8B%92%E7%BB%9D.jpg",
         "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/krea2-dafeiyu-chibi/%E6%8C%A5%E6%89%8B%E6%99%9A%E5%AE%89.jpg"
+      ]
+    },
+    {
+      "id": "gemini-chibi",
+      "name": "双子星娘·Q版",
+      "version": "1.0.0",
+      "description": "猫耳双子星娘（Gemini 娘）Q 版纯白底无文字贴纸表情包，共 25 张覆盖全部六大情绪桶（angry 5 张，happy / sad / shy / confused / daily 各 4 张）。图片由 gpt-image AI 辅助绘制，角色外观参考社区画师 ZipZipPipe 创作的猫耳双子星娘同人设定，非 Google 官方角色，已获原设定作者同意按 CC-BY-NC-SA-4.0 非商业共享。",
+      "maintainer": "sch246",
+      "license": "CC-BY-NC-SA-4.0",
+      "count": 25,
+      "bytes": 4731350,
+      "sha256": "05457e9ca0a27c26255ff4971b619bf872c9ff10337f8cc8c79af58c3aad8d53",
+      "archiveUrl": "https://github.com/yyh-001/dsh-meme-packs/releases/download/gemini-chibi-v1.0.0/gemini-chibi-v1.0.0.zip",
+      "homepage": "https://github.com/yyh-001/dsh-meme-packs/issues/20",
+      "preview": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi.jpg",
+      "keywords": [
+        "双子星娘",
+        "Gemini",
+        "猫耳",
+        "chibi",
+        "Q版",
+        "白底",
+        "无字",
+        "贴纸"
+      ],
+      "previews": [
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%B1%82%E6%8A%B1%E6%8A%B1%E8%B4%B4%E8%B4%B4.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E5%BC%80%E5%BF%83%E6%AF%94%E5%BF%83.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E7%9C%A8%E7%9C%BC%E6%AF%94%E8%80%B6.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E5%85%83%E6%B0%94%E7%82%B9%E8%B5%9E.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E5%AF%B9%E6%88%B3%E6%89%8B%E6%8C%87.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%8D%82%E8%84%B8%E5%AE%B3%E7%BE%9E.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E4%BA%AB%E5%8F%97%E6%91%B8%E5%A4%B4.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%98%9F%E6%98%9F%E7%9C%BC%E6%9C%9F%E5%BE%85.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E5%96%9D%E5%A5%B6%E8%8C%B6%E5%90%83%E7%93%9C.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E7%96%AF%E7%8B%82%E7%A0%81%E5%AD%97.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%8A%B1%E6%9E%95%E6%99%9A%E5%AE%89.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E5%85%83%E6%B0%94%E6%97%A9%E5%AE%89.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E7%9C%AF%E7%9C%BC%E7%9B%AF%E4%BD%8F.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E7%81%B5%E5%85%89%E6%80%9D%E8%80%83.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%BB%A1%E5%A4%B4%E9%97%AE%E5%8F%B7.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E9%9C%87%E6%83%8A%E5%90%93%E4%B8%80%E8%B7%B3.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E5%82%B2%E5%A8%87%E9%BC%93%E5%98%B4.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E8%BE%BE%E5%92%A9%E6%8B%92%E7%BB%9D.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%BF%80%E6%83%85%E5%AF%B9%E7%BA%BF.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%B0%94%E9%BC%93%E9%BC%93%E7%82%B8%E6%AF%9B.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%8A%B1%E5%A4%B4%E6%8A%93%E7%8B%82.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E7%81%B5%E9%AD%82%E5%87%BA%E7%AA%8D.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%B3%AA%E7%9C%BC%E6%B1%82%E9%A5%B6.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E5%A7%94%E5%B1%88%E6%B1%82%E5%AE%89%E6%85%B0.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E9%BB%91%E7%BA%BF%E6%97%A0%E8%AF%AD.jpg"
       ]
     }
   ]

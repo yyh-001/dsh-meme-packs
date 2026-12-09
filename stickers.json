@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T04:05:25Z",
+  "updatedAt": "2026-12-09T04:00:00Z",
   "about": "每条记录是一张表情。用 name、description、text、keywords、useWhen、search 检索。name 是画面内容的短名，也是预览文件名。path 是当前图库包里的原文件。imageUrl 有值时可以直接取图发送。",
   "packs": {
     "official-001": {
@@ -134,6 +134,12 @@
       "version": "1.0.0",
       "license": "CC-BY-NC-SA-4.0",
       "archiveUrl": "https://github.com/yyh-001/dsh-meme-packs/releases/download/krea2-dafeiyu-chibi-v1.0.0/krea2-dafeiyu-chibi-v1.0.0.zip"
+    },
+    "gemini-chibi": {
+      "name": "双子星娘·Q版",
+      "version": "1.0.0",
+      "license": "CC-BY-NC-SA-4.0",
+      "archiveUrl": "https://github.com/yyh-001/dsh-meme-packs/releases/download/gemini-chibi-v1.0.0/gemini-chibi-v1.0.0.zip"
     }
   },
   "stickers": [
@@ -37903,6 +37909,712 @@
       "search": "挥手晚安 一手抱着小蓝鲸玩偶一手高高挥手微笑告别，旁边点缀弯月和星星  拜拜 晚安 再见 下次见 挥手 睡了 辛苦了 大肥鱼 鲸鱼娘 女仆 Q版 表情包 准备睡觉道晚安时 聊完天挥手告别时 daily",
       "preview": "previews/krea2-dafeiyu-chibi/挥手晚安.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/krea2-dafeiyu-chibi/%E6%8C%A5%E6%89%8B%E6%99%9A%E5%AE%89.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/happy/baobao.jpg",
+      "pack": "gemini-chibi",
+      "name": "求抱抱贴贴",
+      "file": "baobao.jpg",
+      "tag": "happy",
+      "description": "双子星娘张开双手求抱抱，温柔安慰贴贴",
+      "text": "",
+      "keywords": [
+        "抱抱",
+        "安慰",
+        "贴贴",
+        "摸头",
+        "暖心",
+        "开心",
+        "猫耳"
+      ],
+      "useWhen": [
+        "温柔安慰对方给个抱抱时",
+        "想贴贴撒娇求抱抱时"
+      ],
+      "path": "memes/happy/baobao.jpg",
+      "caption": "双子星娘张开双手求抱抱，温柔安慰贴贴",
+      "search": "求抱抱贴贴 双子星娘张开双手求抱抱，温柔安慰贴贴  抱抱 安慰 贴贴 摸头 暖心 开心 猫耳 温柔安慰对方给个抱抱时 想贴贴撒娇求抱抱时 happy",
+      "preview": "previews/gemini-chibi/求抱抱贴贴.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%B1%82%E6%8A%B1%E6%8A%B1%E8%B4%B4%E8%B4%B4.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/happy/bixin.jpg",
+      "pack": "gemini-chibi",
+      "name": "开心比心",
+      "file": "bixin.jpg",
+      "tag": "happy",
+      "description": "双子星娘双手胸前比大爱心，小虎牙开心甜笑",
+      "text": "",
+      "keywords": [
+        "比心",
+        "爱心",
+        "喜欢",
+        "爱了",
+        "感谢",
+        "暖心",
+        "贴贴",
+        "开心"
+      ],
+      "useWhen": [
+        "表达喜欢感谢和暖心回应时",
+        "心情超好给对方比心时"
+      ],
+      "path": "memes/happy/bixin.jpg",
+      "caption": "双子星娘双手胸前比大爱心，小虎牙开心甜笑",
+      "search": "开心比心 双子星娘双手胸前比大爱心，小虎牙开心甜笑  比心 爱心 喜欢 爱了 感谢 暖心 贴贴 开心 表达喜欢感谢和暖心回应时 心情超好给对方比心时 happy",
+      "preview": "previews/gemini-chibi/开心比心.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E5%BC%80%E5%BF%83%E6%AF%94%E5%BF%83.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/happy/biye.jpg",
+      "pack": "gemini-chibi",
+      "name": "眨眼比耶",
+      "file": "biye.jpg",
+      "tag": "happy",
+      "description": "双子星娘眨眼比耶，小虎牙超开心好耶",
+      "text": "",
+      "keywords": [
+        "开心",
+        "好耶",
+        "比耶",
+        "胜利",
+        "庆祝",
+        "棒",
+        "夸夸",
+        "眨眼"
+      ],
+      "useWhen": [
+        "事情顺利完成庆祝好耶时",
+        "开心胜利比耶夸夸时"
+      ],
+      "path": "memes/happy/biye.jpg",
+      "caption": "双子星娘眨眼比耶，小虎牙超开心好耶",
+      "search": "眨眼比耶 双子星娘眨眼比耶，小虎牙超开心好耶  开心 好耶 比耶 胜利 庆祝 棒 夸夸 眨眼 事情顺利完成庆祝好耶时 开心胜利比耶夸夸时 happy",
+      "preview": "previews/gemini-chibi/眨眼比耶.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E7%9C%A8%E7%9C%BC%E6%AF%94%E8%80%B6.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/happy/dianzan.jpg",
+      "pack": "gemini-chibi",
+      "name": "元气点赞",
+      "file": "dianzan.jpg",
+      "tag": "happy",
+      "description": "双子星娘竖起大拇指元气点赞，闪闪发光夸夸",
+      "text": "",
+      "keywords": [
+        "点赞",
+        "大拇指",
+        "厉害",
+        "牛",
+        "棒",
+        "夸夸",
+        "收到",
+        "好的",
+        "OK",
+        "赞"
+      ],
+      "useWhen": [
+        "夸对方厉害表示认可时",
+        "爽快回应收到OK没问题时"
+      ],
+      "path": "memes/happy/dianzan.jpg",
+      "caption": "双子星娘竖起大拇指元气点赞，闪闪发光夸夸",
+      "search": "元气点赞 双子星娘竖起大拇指元气点赞，闪闪发光夸夸  点赞 大拇指 厉害 牛 棒 夸夸 收到 好的 OK 赞 夸对方厉害表示认可时 爽快回应收到OK没问题时 happy",
+      "preview": "previews/gemini-chibi/元气点赞.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E5%85%83%E6%B0%94%E7%82%B9%E8%B5%9E.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/shy/chuochuo.jpg",
+      "pack": "gemini-chibi",
+      "name": "对戳手指",
+      "file": "chuochuo.jpg",
+      "tag": "shy",
+      "description": "双子星娘脸红低眉，双手食指对戳扭捏不好意思",
+      "text": "",
+      "keywords": [
+        "对戳",
+        "指尖",
+        "扭捏",
+        "不好意思",
+        "害羞",
+        "拜托",
+        "求求了",
+        "犹豫"
+      ],
+      "useWhen": [
+        "不好意思开口扭捏拜托时",
+        "害羞犹豫小声求求对方时"
+      ],
+      "path": "memes/shy/chuochuo.jpg",
+      "caption": "双子星娘脸红低眉，双手食指对戳扭捏不好意思",
+      "search": "对戳手指 双子星娘脸红低眉，双手食指对戳扭捏不好意思  对戳 指尖 扭捏 不好意思 害羞 拜托 求求了 犹豫 不好意思开口扭捏拜托时 害羞犹豫小声求求对方时 shy",
+      "preview": "previews/gemini-chibi/对戳手指.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E5%AF%B9%E6%88%B3%E6%89%8B%E6%8C%87.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/shy/haixiu.jpg",
+      "pack": "gemini-chibi",
+      "name": "捂脸害羞",
+      "file": "haixiu.jpg",
+      "tag": "shy",
+      "description": "双子星娘双手捂脸冒蒸汽，脸红害羞偷看",
+      "text": "",
+      "keywords": [
+        "害羞",
+        "脸红",
+        "捂脸",
+        "偷看",
+        "蒸汽",
+        "心动",
+        "羞涩"
+      ],
+      "useWhen": [
+        "被夸得脸红冒蒸汽害羞时",
+        "不好意思捂脸偷看时"
+      ],
+      "path": "memes/shy/haixiu.jpg",
+      "caption": "双子星娘双手捂脸冒蒸汽，脸红害羞偷看",
+      "search": "捂脸害羞 双子星娘双手捂脸冒蒸汽，脸红害羞偷看  害羞 脸红 捂脸 偷看 蒸汽 心动 羞涩 被夸得脸红冒蒸汽害羞时 不好意思捂脸偷看时 shy",
+      "preview": "previews/gemini-chibi/捂脸害羞.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%8D%82%E8%84%B8%E5%AE%B3%E7%BE%9E.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/shy/motou.jpg",
+      "pack": "gemini-chibi",
+      "name": "享受摸头",
+      "file": "motou.jpg",
+      "tag": "shy",
+      "description": "双子星娘压低猫耳眯眼微笑，享受温柔摸头杀",
+      "text": "",
+      "keywords": [
+        "摸头",
+        "摸摸头",
+        "乖巧",
+        "撒娇",
+        "蹭蹭",
+        "享受",
+        "害羞",
+        "开心",
+        "贴贴"
+      ],
+      "useWhen": [
+        "乖巧撒娇享受摸头夸奖时",
+        "开心蹭蹭回应温柔安抚时"
+      ],
+      "path": "memes/shy/motou.jpg",
+      "caption": "双子星娘压低猫耳眯眼微笑，享受温柔摸头杀",
+      "search": "享受摸头 双子星娘压低猫耳眯眼微笑，享受温柔摸头杀  摸头 摸摸头 乖巧 撒娇 蹭蹭 享受 害羞 开心 贴贴 乖巧撒娇享受摸头夸奖时 开心蹭蹭回应温柔安抚时 shy",
+      "preview": "previews/gemini-chibi/享受摸头.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E4%BA%AB%E5%8F%97%E6%91%B8%E5%A4%B4.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/shy/xingxingyan.jpg",
+      "pack": "gemini-chibi",
+      "name": "星星眼期待",
+      "file": "xingxingyan.jpg",
+      "tag": "shy",
+      "description": "双子星娘双手托腮四角星眼，超期待心动",
+      "text": "",
+      "keywords": [
+        "星星眼",
+        "期待",
+        "心动",
+        "喜欢",
+        "崇拜",
+        "托腮",
+        "花痴",
+        "贴贴"
+      ],
+      "useWhen": [
+        "超级期待心动崇拜时",
+        "看到喜欢的东西两眼放光时"
+      ],
+      "path": "memes/shy/xingxingyan.jpg",
+      "caption": "双子星娘双手托腮四角星眼，超期待心动",
+      "search": "星星眼期待 双子星娘双手托腮四角星眼，超期待心动  星星眼 期待 心动 喜欢 崇拜 托腮 花痴 贴贴 超级期待心动崇拜时 看到喜欢的东西两眼放光时 shy",
+      "preview": "previews/gemini-chibi/星星眼期待.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%98%9F%E6%98%9F%E7%9C%BC%E6%9C%9F%E5%BE%85.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/daily/chigua.jpg",
+      "pack": "gemini-chibi",
+      "name": "喝奶茶吃瓜",
+      "file": "chigua.jpg",
+      "tag": "daily",
+      "description": "双子星娘双手捧着星空珍珠奶茶嘬吸管，津津有味看戏吃瓜",
+      "text": "",
+      "keywords": [
+        "吃瓜",
+        "喝奶茶",
+        "珍珠奶茶",
+        "看戏",
+        "摸鱼",
+        "淡定",
+        "围观",
+        "日常"
+      ],
+      "useWhen": [
+        "淡定围观看戏吃瓜时",
+        "摸鱼喝奶茶放松闲聊时"
+      ],
+      "path": "memes/daily/chigua.jpg",
+      "caption": "双子星娘双手捧着星空珍珠奶茶嘬吸管，津津有味看戏吃瓜",
+      "search": "喝奶茶吃瓜 双子星娘双手捧着星空珍珠奶茶嘬吸管，津津有味看戏吃瓜  吃瓜 喝奶茶 珍珠奶茶 看戏 摸鱼 淡定 围观 日常 淡定围观看戏吃瓜时 摸鱼喝奶茶放松闲聊时 daily",
+      "preview": "previews/gemini-chibi/喝奶茶吃瓜.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E5%96%9D%E5%A5%B6%E8%8C%B6%E5%90%83%E7%93%9C.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/daily/mazi.jpg",
+      "pack": "gemini-chibi",
+      "name": "疯狂码字",
+      "file": "mazi.jpg",
+      "tag": "daily",
+      "description": "双子星娘眼冒星光双手残影狂敲笔记本，文思泉涌疯狂码字",
+      "text": "",
+      "keywords": [
+        "敲键盘",
+        "码字",
+        "文思泉涌",
+        "写小说",
+        "写文章",
+        "赶稿",
+        "灵感",
+        "创作",
+        "写代码",
+        "赶工",
+        "加班",
+        "搬砖",
+        "专注",
+        "工作",
+        "日常"
+      ],
+      "useWhen": [
+        "文思泉涌赶稿写代码时",
+        "专注加班搬砖高强度输出时"
+      ],
+      "path": "memes/daily/mazi.jpg",
+      "caption": "双子星娘眼冒星光双手残影狂敲笔记本，文思泉涌疯狂码字",
+      "search": "疯狂码字 双子星娘眼冒星光双手残影狂敲笔记本，文思泉涌疯狂码字  敲键盘 码字 文思泉涌 写小说 写文章 赶稿 灵感 创作 写代码 赶工 加班 搬砖 专注 工作 日常 文思泉涌赶稿写代码时 专注加班搬砖高强度输出时 daily",
+      "preview": "previews/gemini-chibi/疯狂码字.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E7%96%AF%E7%8B%82%E7%A0%81%E5%AD%97.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/daily/wanan.jpg",
+      "pack": "gemini-chibi",
+      "name": "抱枕晚安",
+      "file": "wanan.jpg",
+      "tag": "daily",
+      "description": "双子星娘抱星星枕头半眯眼，困困晚安",
+      "text": "",
+      "keywords": [
+        "晚安",
+        "睡觉",
+        "困",
+        "抱枕",
+        "休息",
+        "摸鱼",
+        "躺平",
+        "日常"
+      ],
+      "useWhen": [
+        "困了准备睡觉道晚安时",
+        "聊完天互相道别休息时"
+      ],
+      "path": "memes/daily/wanan.jpg",
+      "caption": "双子星娘抱星星枕头半眯眼，困困晚安",
+      "search": "抱枕晚安 双子星娘抱星星枕头半眯眼，困困晚安  晚安 睡觉 困 抱枕 休息 摸鱼 躺平 日常 困了准备睡觉道晚安时 聊完天互相道别休息时 daily",
+      "preview": "previews/gemini-chibi/抱枕晚安.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%8A%B1%E6%9E%95%E6%99%9A%E5%AE%89.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/daily/zaoan.jpg",
+      "pack": "gemini-chibi",
+      "name": "元气早安",
+      "file": "zaoan.jpg",
+      "tag": "daily",
+      "description": "双子星娘高举小手元气挥手打招呼，旁边挂着笑脸小太阳",
+      "text": "",
+      "keywords": [
+        "早安",
+        "早上好",
+        "你好",
+        "嗨",
+        "打招呼",
+        "来了",
+        "元气",
+        "挥手",
+        "上班",
+        "日常"
+      ],
+      "useWhen": [
+        "早上打招呼道早安时",
+        "精神满满开始新一天时"
+      ],
+      "path": "memes/daily/zaoan.jpg",
+      "caption": "双子星娘高举小手元气挥手打招呼，旁边挂着笑脸小太阳",
+      "search": "元气早安 双子星娘高举小手元气挥手打招呼，旁边挂着笑脸小太阳  早安 早上好 你好 嗨 打招呼 来了 元气 挥手 上班 日常 早上打招呼道早安时 精神满满开始新一天时 daily",
+      "preview": "previews/gemini-chibi/元气早安.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E5%85%83%E6%B0%94%E6%97%A9%E5%AE%89.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/confused/ding.jpg",
+      "pack": "gemini-chibi",
+      "name": "眯眼盯住",
+      "file": "ding.jpg",
+      "tag": "confused",
+      "description": "双子星娘双爪趴边探头，半眯怀疑眼紧紧盯住你",
+      "text": "",
+      "keywords": [
+        "盯",
+        "怀疑",
+        "审视",
+        "真的吗",
+        "就这",
+        "眯眼",
+        "观察",
+        "警惕",
+        "探头"
+      ],
+      "useWhen": [
+        "怀疑对方话里有假审视时",
+        "暗中观察警惕盯着看时"
+      ],
+      "path": "memes/confused/ding.jpg",
+      "caption": "双子星娘双爪趴边探头，半眯怀疑眼紧紧盯住你",
+      "search": "眯眼盯住 双子星娘双爪趴边探头，半眯怀疑眼紧紧盯住你  盯 怀疑 审视 真的吗 就这 眯眼 观察 警惕 探头 怀疑对方话里有假审视时 暗中观察警惕盯着看时 confused",
+      "preview": "previews/gemini-chibi/眯眼盯住.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E7%9C%AF%E7%9C%BC%E7%9B%AF%E4%BD%8F.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/confused/sikao.jpg",
+      "pack": "gemini-chibi",
+      "name": "灵光思考",
+      "file": "sikao.jpg",
+      "tag": "confused",
+      "description": "双子星娘单手托下巴仰望思考，头顶冒出发光小灯泡",
+      "text": "",
+      "keywords": [
+        "思考",
+        "想想",
+        "琢磨",
+        "灵光一闪",
+        "主意",
+        "灯泡",
+        "分析",
+        "有想法"
+      ],
+      "useWhen": [
+        "认真琢磨分析问题时",
+        "灵光一闪想到好主意时"
+      ],
+      "path": "memes/confused/sikao.jpg",
+      "caption": "双子星娘单手托下巴仰望思考，头顶冒出发光小灯泡",
+      "search": "灵光思考 双子星娘单手托下巴仰望思考，头顶冒出发光小灯泡  思考 想想 琢磨 灵光一闪 主意 灯泡 分析 有想法 认真琢磨分析问题时 灵光一闪想到好主意时 confused",
+      "preview": "previews/gemini-chibi/灵光思考.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E7%81%B5%E5%85%89%E6%80%9D%E8%80%83.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/confused/wenhao.jpg",
+      "pack": "gemini-chibi",
+      "name": "满头问号",
+      "file": "wenhao.jpg",
+      "tag": "confused",
+      "description": "双子星娘歪头点脸蛋，满头彩色问号",
+      "text": "",
+      "keywords": [
+        "问号",
+        "困惑",
+        "疑惑",
+        "歪头",
+        "思考",
+        "不懂",
+        "啊这"
+      ],
+      "useWhen": [
+        "没看懂对方意思一脸疑惑时",
+        "遇到迷惑发言打出问号时"
+      ],
+      "path": "memes/confused/wenhao.jpg",
+      "caption": "双子星娘歪头点脸蛋，满头彩色问号",
+      "search": "满头问号 双子星娘歪头点脸蛋，满头彩色问号  问号 困惑 疑惑 歪头 思考 不懂 啊这 没看懂对方意思一脸疑惑时 遇到迷惑发言打出问号时 confused",
+      "preview": "previews/gemini-chibi/满头问号.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%BB%A1%E5%A4%B4%E9%97%AE%E5%8F%B7.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/confused/zhenjing.jpg",
+      "pack": "gemini-chibi",
+      "name": "震惊吓一跳",
+      "file": "zhenjing.jpg",
+      "tag": "confused",
+      "description": "双子星娘瞪大眼睛举双手，震惊吓一跳",
+      "text": "",
+      "keywords": [
+        "震惊",
+        "惊讶",
+        "吓一跳",
+        "吃惊",
+        "惊呼",
+        "离谱"
+      ],
+      "useWhen": [
+        "听到离谱消息吓一跳时",
+        "非常吃惊不敢相信时"
+      ],
+      "path": "memes/confused/zhenjing.jpg",
+      "caption": "双子星娘瞪大眼睛举双手，震惊吓一跳",
+      "search": "震惊吓一跳 双子星娘瞪大眼睛举双手，震惊吓一跳  震惊 惊讶 吓一跳 吃惊 惊呼 离谱 听到离谱消息吓一跳时 非常吃惊不敢相信时 confused",
+      "preview": "previews/gemini-chibi/震惊吓一跳.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E9%9C%87%E6%83%8A%E5%90%93%E4%B8%80%E8%B7%B3.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/angry/aojiao.jpg",
+      "pack": "gemini-chibi",
+      "name": "傲娇鼓嘴",
+      "file": "aojiao.jpg",
+      "tag": "angry",
+      "description": "双子星娘双手抱胸别过头傲娇鼓嘴，哼一声",
+      "text": "",
+      "keywords": [
+        "傲娇",
+        "哼",
+        "抱胸",
+        "不理你",
+        "才不是",
+        "别扭",
+        "嘴硬",
+        "气鼓鼓"
+      ],
+      "useWhen": [
+        "被夸了不好意思嘴硬傲娇时",
+        "假装生气不理对方时"
+      ],
+      "path": "memes/angry/aojiao.jpg",
+      "caption": "双子星娘双手抱胸别过头傲娇鼓嘴，哼一声",
+      "search": "傲娇鼓嘴 双子星娘双手抱胸别过头傲娇鼓嘴，哼一声  傲娇 哼 抱胸 不理你 才不是 别扭 嘴硬 气鼓鼓 被夸了不好意思嘴硬傲娇时 假装生气不理对方时 angry",
+      "preview": "previews/gemini-chibi/傲娇鼓嘴.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E5%82%B2%E5%A8%87%E9%BC%93%E5%98%B4.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/angry/damei.jpg",
+      "pack": "gemini-chibi",
+      "name": "达咩拒绝",
+      "file": "damei.jpg",
+      "tag": "angry",
+      "description": "双子星娘双手比叉，鼓嘴达咩拒绝",
+      "text": "",
+      "keywords": [
+        "拒绝",
+        "达咩",
+        "不要",
+        "不行",
+        "叉",
+        "反对",
+        "嫌弃"
+      ],
+      "useWhen": [
+        "明确拒绝不合理要求时",
+        "表示达咩不可以时"
+      ],
+      "path": "memes/angry/damei.jpg",
+      "caption": "双子星娘双手比叉，鼓嘴达咩拒绝",
+      "search": "达咩拒绝 双子星娘双手比叉，鼓嘴达咩拒绝  拒绝 达咩 不要 不行 叉 反对 嫌弃 明确拒绝不合理要求时 表示达咩不可以时 angry",
+      "preview": "previews/gemini-chibi/达咩拒绝.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E8%BE%BE%E5%92%A9%E6%8B%92%E7%BB%9D.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/angry/duixian.jpg",
+      "pack": "gemini-chibi",
+      "name": "激情对线",
+      "file": "duixian.jpg",
+      "tag": "angry",
+      "description": "双子星娘皱眉张嘴猛拍笔记本键盘，激情网络对线",
+      "text": "",
+      "keywords": [
+        "对线",
+        "网络对线",
+        "键盘侠",
+        "吵架",
+        "反驳",
+        "怒敲键盘",
+        "生气",
+        "喷人",
+        "辩论"
+      ],
+      "useWhen": [
+        "热烈辩论或吐槽反驳时",
+        "疯狂敲键盘据理力争时"
+      ],
+      "path": "memes/angry/duixian.jpg",
+      "caption": "双子星娘皱眉张嘴猛拍笔记本键盘，激情网络对线",
+      "search": "激情对线 双子星娘皱眉张嘴猛拍笔记本键盘，激情网络对线  对线 网络对线 键盘侠 吵架 反驳 怒敲键盘 生气 喷人 辩论 热烈辩论或吐槽反驳时 疯狂敲键盘据理力争时 angry",
+      "preview": "previews/gemini-chibi/激情对线.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%BF%80%E6%83%85%E5%AF%B9%E7%BA%BF.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/angry/zhamiao.jpg",
+      "pack": "gemini-chibi",
+      "name": "气鼓鼓炸毛",
+      "file": "zhamiao.jpg",
+      "tag": "angry",
+      "description": "双子星娘鼓嘴握拳炸毛，气鼓鼓生闷气",
+      "text": "",
+      "keywords": [
+        "生气",
+        "气鼓鼓",
+        "炸毛",
+        "愤怒",
+        "哼",
+        "讨厌",
+        "拳头"
+      ],
+      "useWhen": [
+        "被惹毛气鼓鼓生闷气时",
+        "抗议表达不满时"
+      ],
+      "path": "memes/angry/zhamiao.jpg",
+      "caption": "双子星娘鼓嘴握拳炸毛，气鼓鼓生闷气",
+      "search": "气鼓鼓炸毛 双子星娘鼓嘴握拳炸毛，气鼓鼓生闷气  生气 气鼓鼓 炸毛 愤怒 哼 讨厌 拳头 被惹毛气鼓鼓生闷气时 抗议表达不满时 angry",
+      "preview": "previews/gemini-chibi/气鼓鼓炸毛.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%B0%94%E9%BC%93%E9%BC%93%E7%82%B8%E6%AF%9B.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/angry/zhuakuang.jpg",
+      "pack": "gemini-chibi",
+      "name": "抱头抓狂",
+      "file": "zhuakuang.jpg",
+      "tag": "angry",
+      "description": "双子星娘双手抱头蚊香眼炸毛大喊，彻底抓狂",
+      "text": "",
+      "keywords": [
+        "抓狂",
+        "崩溃",
+        "急了",
+        "抱头",
+        "蚊香眼",
+        "发疯",
+        "受不了",
+        "救命"
+      ],
+      "useWhen": [
+        "遇到离谱问题崩溃抓狂时",
+        "实在受不了大喊救命时"
+      ],
+      "path": "memes/angry/zhuakuang.jpg",
+      "caption": "双子星娘双手抱头蚊香眼炸毛大喊，彻底抓狂",
+      "search": "抱头抓狂 双子星娘双手抱头蚊香眼炸毛大喊，彻底抓狂  抓狂 崩溃 急了 抱头 蚊香眼 发疯 受不了 救命 遇到离谱问题崩溃抓狂时 实在受不了大喊救命时 angry",
+      "preview": "previews/gemini-chibi/抱头抓狂.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%8A%B1%E5%A4%B4%E6%8A%93%E7%8B%82.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/sad/linghun.jpg",
+      "pack": "gemini-chibi",
+      "name": "灵魂出窍",
+      "file": "linghun.jpg",
+      "tag": "sad",
+      "description": "双子星娘瘫软趴平流口水，头顶飘出四角星小幽灵灵魂出窍",
+      "text": "",
+      "keywords": [
+        "灵魂出窍",
+        "燃尽",
+        "累瘫",
+        "摆烂",
+        "寄了",
+        "没电",
+        "困",
+        "趴平",
+        "下班"
+      ],
+      "useWhen": [
+        "累瘫燃尽彻底没电摆烂时",
+        "干完活下班瘫软放空时"
+      ],
+      "path": "memes/sad/linghun.jpg",
+      "caption": "双子星娘瘫软趴平流口水，头顶飘出四角星小幽灵灵魂出窍",
+      "search": "灵魂出窍 双子星娘瘫软趴平流口水，头顶飘出四角星小幽灵灵魂出窍  灵魂出窍 燃尽 累瘫 摆烂 寄了 没电 困 趴平 下班 累瘫燃尽彻底没电摆烂时 干完活下班瘫软放空时 sad",
+      "preview": "previews/gemini-chibi/灵魂出窍.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E7%81%B5%E9%AD%82%E5%87%BA%E7%AA%8D.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/sad/qiurao.jpg",
+      "pack": "gemini-chibi",
+      "name": "泪眼求饶",
+      "file": "qiurao.jpg",
+      "tag": "sad",
+      "description": "双子星娘猫耳塌下泪眼汪汪，双手合十求饶道歉",
+      "text": "",
+      "keywords": [
+        "求饶",
+        "道歉",
+        "对不起",
+        "错了",
+        "求原谅",
+        "饶命",
+        "拜托",
+        "可怜"
+      ],
+      "useWhen": [
+        "做错事诚恳道歉求原谅时",
+        "合十拜托对方放过自己时"
+      ],
+      "path": "memes/sad/qiurao.jpg",
+      "caption": "双子星娘猫耳塌下泪眼汪汪，双手合十求饶道歉",
+      "search": "泪眼求饶 双子星娘猫耳塌下泪眼汪汪，双手合十求饶道歉  求饶 道歉 对不起 错了 求原谅 饶命 拜托 可怜 做错事诚恳道歉求原谅时 合十拜托对方放过自己时 sad",
+      "preview": "previews/gemini-chibi/泪眼求饶.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%B3%AA%E7%9C%BC%E6%B1%82%E9%A5%B6.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/sad/weiqu.jpg",
+      "pack": "gemini-chibi",
+      "name": "委屈求安慰",
+      "file": "weiqu.jpg",
+      "tag": "sad",
+      "description": "双子星娘泪汪汪攥袖口，委屈求安慰",
+      "text": "",
+      "keywords": [
+        "委屈",
+        "难过",
+        "哭",
+        "泪汪汪",
+        "可怜",
+        "求抱抱",
+        "心疼"
+      ],
+      "useWhen": [
+        "受委屈难过求抱抱安慰时",
+        "可怜巴巴卖惨撒娇时"
+      ],
+      "path": "memes/sad/weiqu.jpg",
+      "caption": "双子星娘泪汪汪攥袖口，委屈求安慰",
+      "search": "委屈求安慰 双子星娘泪汪汪攥袖口，委屈求安慰  委屈 难过 哭 泪汪汪 可怜 求抱抱 心疼 受委屈难过求抱抱安慰时 可怜巴巴卖惨撒娇时 sad",
+      "preview": "previews/gemini-chibi/委屈求安慰.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E5%A7%94%E5%B1%88%E6%B1%82%E5%AE%89%E6%85%B0.jpg"
+    },
+    {
+      "id": "gemini-chibi/memes/sad/wuyu.jpg",
+      "pack": "gemini-chibi",
+      "name": "黑线无语",
+      "file": "wuyu.jpg",
+      "tag": "sad",
+      "description": "双子星娘满头黑线挂汗滴，死鱼眼无语",
+      "text": "",
+      "keywords": [
+        "无语",
+        "汗颜",
+        "死鱼眼",
+        "黑线",
+        "崩溃",
+        "累",
+        "叹气"
+      ],
+      "useWhen": [
+        "对离谱情况满头黑线无语时",
+        "无奈叹气汗颜吐槽时"
+      ],
+      "path": "memes/sad/wuyu.jpg",
+      "caption": "双子星娘满头黑线挂汗滴，死鱼眼无语",
+      "search": "黑线无语 双子星娘满头黑线挂汗滴，死鱼眼无语  无语 汗颜 死鱼眼 黑线 崩溃 累 叹气 对离谱情况满头黑线无语时 无奈叹气汗颜吐槽时 sad",
+      "preview": "previews/gemini-chibi/黑线无语.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E9%BB%91%E7%BA%BF%E6%97%A0%E8%AF%AD.jpg"
     }
   ]
 }
