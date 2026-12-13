@@ -31,6 +31,7 @@
 | AI娘化表情包 | 1.0.1 | 27 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/pack-mwlrubqa-v1.0.1/pack-mwlrubqa-v1.0.1.zip)（512px 透明底 WebP，1.6MB） |
 | Krea2大肥鱼·Q版日常 | 1.0.1 | 20 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/krea2-dafeiyu-chibi-v1.0.1/krea2-dafeiyu-chibi-v1.0.1.zip)（1024px 白底 JPG，4.1MB） |
 | 双子星娘·Q版 | 1.0.0 | 25 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/gemini-chibi-v1.0.0/gemini-chibi-v1.0.0.zip)（768px 白底 JPG，4.5MB） |
+| 白猫娘表情包 | 1.0.0 | 31 张 | CC-BY-NC-SA-4.0 | [下载 ZIP](https://github.com/yyh-001/dsh-meme-packs/releases/download/baise-maoniang-v1.0.0/baise-maoniang-v1.0.0.zip)（832px 米黄底 PNG，17.0MB） |
 
 ## 导入方法
 

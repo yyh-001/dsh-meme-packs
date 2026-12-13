@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T04:37:39Z",
+  "updatedAt": "2026-12-13T11:52:30Z",
   "packs": [
     {
       "id": "official-001",
@@ -1151,6 +1151,63 @@
         "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E6%B3%AA%E7%9C%BC%E6%B1%82%E9%A5%B6.jpg",
         "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E5%A7%94%E5%B1%88%E6%B1%82%E5%AE%89%E6%85%B0.jpg",
         "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E9%BB%91%E7%BA%BF%E6%97%A0%E8%AF%AD.jpg"
+      ]
+    },
+    {
+      "id": "baise-maoniang",
+      "name": "白猫娘表情包",
+      "version": "1.0.0",
+      "description": "白发猫耳少女白猫娘 Q 版表情包，共 31 张 832×832 米黄底 PNG：黄卫衣、猫耳、灰白呆毛，覆盖全部六大情绪桶（happy 6、daily 4、sad 4、angry 3、surprised 3、confused 2，另有 shy 2 / like・sleep・morning・work・see・meow・givemoney 各 1）。情绪从好耶、行吧、摸鱼、破防、稳了、完了、生气、疑惑、晕了、比心、害羞、花痴、睡觉、早安、无语、求饶、嫌弃、加班、惊喜、思考、拒绝、偷看、得意、喵、要钱，另外附 1 张角色参考原图。",
+      "maintainer": "MasterTiger223",
+      "license": "CC-BY-NC-SA-4.0",
+      "count": 31,
+      "bytes": 16951277,
+      "sha256": "a1af2d1eeba63b65fc1a03b4f788a0dd16b8ae03f0b05fa4406e3851f8e49eae",
+      "archiveUrl": "https://github.com/yyh-001/dsh-meme-packs/releases/download/baise-maoniang-v1.0.0/baise-maoniang-v1.0.0.zip",
+      "source": "https://github.com/yyh-001/dsh-meme-packs/issues/21",
+      "preview": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang.jpg",
+      "keywords": [
+        "白猫娘",
+        "猫娘",
+        "猫耳",
+        "白发",
+        "黄卫衣",
+        "Q版",
+        "米黄底",
+        "无字"
+      ],
+      "previews": [
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%94%9F%E6%B0%94%E4%BA%86.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%AB%8C%E5%BC%83.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%8B%92%E7%BB%9D.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%96%91%E6%83%91.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%80%9D%E8%80%83.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E8%A1%8C%E5%90%A7.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%91%B8%E9%B1%BC.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%91%86%E7%83%82.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E8%A6%81%E9%92%B1.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%A5%BD%E8%80%B6.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%A8%B3%E4%BA%86%E7%B2%89%E8%A1%A3.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%A8%B3%E4%BA%86%E7%BA%A2%E7%9E%B3.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%A8%B3%E4%BA%86%E7%BB%BF%E7%9E%B3.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%83%8A%E5%96%9C.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%BE%97%E6%84%8F.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%AF%94%E5%BF%83.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%96%B5.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%97%A9%E5%AE%89.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%A0%B4%E9%98%B2.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%99%95%E4%BA%86.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%97%A0%E8%AF%AD.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%B1%82%E9%A5%B6.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%81%B7%E7%9C%8B.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%AE%B3%E7%BE%9E.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E8%8A%B1%E7%97%B4.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%9D%A1%E8%A7%89.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%AE%8C%E4%BA%86.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%B3%9F%E4%BA%86.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%90%93%E4%B8%80%E8%B7%B3.jpg",
+        "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%8A%A0%E7%8F%AD.jpg"
       ]
     }
   ]
