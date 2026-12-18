@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T11:52:30Z",
+  "updatedAt": "2026-12-18T07:33:17Z",
   "packs": [
     {
       "id": "official-001",
@@ -1155,18 +1155,20 @@
     },
     {
       "id": "baise-maoniang",
-      "name": "白猫娘表情包",
-      "version": "1.0.0",
-      "description": "白发猫耳少女白猫娘 Q 版表情包，共 31 张 832×832 米黄底 PNG：黄卫衣、猫耳、灰白呆毛，覆盖全部六大情绪桶（happy 6、daily 4、sad 4、angry 3、surprised 3、confused 2，另有 shy 2 / like・sleep・morning・work・see・meow・givemoney 各 1）。情绪从好耶、行吧、摸鱼、破防、稳了、完了、生气、疑惑、晕了、比心、害羞、花痴、睡觉、早安、无语、求饶、嫌弃、加班、惊喜、思考、拒绝、偷看、得意、喵、要钱，另外附 1 张角色参考原图。",
+      "name": "NEKO",
+      "version": "1.0.1",
+      "description": "NEKO（白发猫耳少女白猫娘）Q 版表情包，共 31 张 832×832 米黄底 PNG：黄卫衣、猫耳、灰白呆毛，覆盖全部六大情绪桶（happy 6、daily 4、sad 4、angry 3、surprised 3、confused 2，另有 shy 2 / like・sleep・morning・work・see・meow・givemoney 各 1）。情绪从好耶、行吧、摸鱼、破防、稳了、完了、生气、疑惑、晕了、比心、害羞、花痴、睡觉、早安、无语、求饶、嫌弃、加班、惊喜、思考、拒绝、偷看、得意、喵、要钱，另外附 1 张角色参考原图。",
       "maintainer": "MasterTiger223",
       "license": "CC-BY-NC-SA-4.0",
       "count": 31,
-      "bytes": 16951277,
-      "sha256": "a1af2d1eeba63b65fc1a03b4f788a0dd16b8ae03f0b05fa4406e3851f8e49eae",
-      "archiveUrl": "https://github.com/yyh-001/dsh-meme-packs/releases/download/baise-maoniang-v1.0.0/baise-maoniang-v1.0.0.zip",
+      "bytes": 16951492,
+      "sha256": "90d6977f3fe5442fefc10cd62649cd294183073ceb09b50cc2e2237e24429738",
+      "archiveUrl": "https://github.com/yyh-001/dsh-meme-packs/releases/download/baise-maoniang-v1.0.1/baise-maoniang-v1.0.1.zip",
       "source": "https://github.com/yyh-001/dsh-meme-packs/issues/21",
+      "homepage": "https://space.bilibili.com/484575832",
       "preview": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang.jpg",
       "keywords": [
+        "NEKO",
         "白猫娘",
         "猫娘",
         "猫耳",

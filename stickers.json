@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T11:52:30Z",
+  "updatedAt": "2026-12-18T07:33:17Z",
   "about": "每条记录是一张表情。用 name、description、text、keywords、useWhen、search 检索。name 是画面内容的短名，也是预览文件名。path 是当前图库包里的原文件。imageUrl 有值时可以直接取图发送。",
   "packs": {
     "official-001": {
@@ -142,10 +142,10 @@
       "archiveUrl": "https://github.com/yyh-001/dsh-meme-packs/releases/download/gemini-chibi-v1.0.0/gemini-chibi-v1.0.0.zip"
     },
     "baise-maoniang": {
-      "name": "白猫娘表情包",
-      "version": "1.0.0",
+      "name": "NEKO",
+      "version": "1.0.1",
       "license": "CC-BY-NC-SA-4.0",
-      "archiveUrl": "https://github.com/yyh-001/dsh-meme-packs/releases/download/baise-maoniang-v1.0.0/baise-maoniang-v1.0.0.zip"
+      "archiveUrl": "https://github.com/yyh-001/dsh-meme-packs/releases/download/baise-maoniang-v1.0.1/baise-maoniang-v1.0.1.zip"
     }
   },
   "stickers": [

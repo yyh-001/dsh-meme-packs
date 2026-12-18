@@ -199,12 +199,13 @@
 
 ## baise-maoniang
 
-- 名称：白猫娘表情包
+- 名称：NEKO
 - 投稿与署名：[MasterTiger223](https://github.com/MasterTiger223)（[issue #21](https://github.com/yyh-001/dsh-meme-packs/issues/21)）
+- 作者主页：[丿虎师傅](https://space.bilibili.com/484575832)（B 站）
 - 上游与创作方式：投稿者声明原创并确认有权公开分发；PNG 内嵌本地 ComfyUI 生成参数，角色为投稿者自设的白发猫耳少女（黄色卫衣），非既有作品角色。
 - 许可标记：`CC-BY-NC-SA-4.0`（署名、非商业、相同方式共享）。
-- 维护说明：含 31 张米黄底无字 PNG（30 张 832×832 表情 + 1 张 1024×1024 角色参考原图），覆盖全部六大情绪桶（happy 6、daily 4、sad 4、angry 3、surprised 3、confused 2，另有 shy 2 与 like・sleep・morning・work・see・meow・givemoney 各 1）。保留投稿图片原始字节，仅重建 `index.db` / `manifest.json` 与预览；投稿原 `index.db` 的 tag 全是包名 `baise-maoniang`，已按画面重标为 14 个情绪 tag 并把文件移入 `memes/<tag>/`；使用 `scripts/build-pack.mjs --denoise --enrich` 升级 Schema v2（31/31 `use_when`，全库无高频模板词）。与本地参考语料 1,709 张（仓库 23 个图库预览、已装 4 个图库、内置图库）逐字节 + dHash 比对无重复。发布 ZIP 16951277 bytes，sha256 `a1af2d1eeba63b65fc1a03b4f788a0dd16b8ae03f0b05fa4406e3851f8e49eae`。
-- 说明：投稿者如愿意公开作者主页可随时补充署名；权利人如不希望作品在此分发，可提 issue 要求下架。
+- 维护说明：含 31 张米黄底无字 PNG（30 张 832×832 表情 + 1 张 1024×1024 角色参考原图），覆盖全部六大情绪桶（happy 6、daily 4、sad 4、angry 3、surprised 3、confused 2，另有 shy 2 与 like・sleep・morning・work・see・meow・givemoney 各 1）。保留投稿图片原始字节，仅重建 `index.db` / `manifest.json` 与预览；投稿原 `index.db` 的 tag 全是包名 `baise-maoniang`，已按画面重标为 14 个情绪 tag 并把文件移入 `memes/<tag>/`；使用 `scripts/build-pack.mjs --denoise --enrich` 升级 Schema v2（31/31 `use_when`，全库无高频模板词）。与本地参考语料 1,709 张（仓库 23 个图库预览、已装 4 个图库、内置图库）逐字节 + dHash 比对无重复。v1.0.1：按投稿人在 issue #21 确认，正式名称由「白猫娘表情包」改为「NEKO」，补充作者主页 B 站「丿虎师傅」；仅更新 `manifest.json` 的名称/版本/标签/署名与索引外的元数据，31 张图片与 `index.db` 与 v1.0.0 逐字节一致。发布 ZIP 16951492 bytes，sha256 `90d6977f3fe5442fefc10cd62649cd294183073ceb09b50cc2e2237e24429738`。
+- 说明：权利人如不希望作品在此分发，可提 issue 要求下架。
 
 ## 2026-12 Schema v2 检索优化批量维护记录
 
