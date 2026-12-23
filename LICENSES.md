@@ -200,11 +200,12 @@
 ## baise-maoniang
 
 - 名称：NEKO
-- 投稿与署名：[MasterTiger223](https://github.com/MasterTiger223)（[issue #21](https://github.com/yyh-001/dsh-meme-packs/issues/21)）
+- 投稿与署名：[MasterTiger223](https://github.com/MasterTiger223)（[issue #21](https://github.com/yyh-001/dsh-meme-packs/issues/21)，v1.1.0 更新见 [issue #23](https://github.com/yyh-001/dsh-meme-packs/issues/23)）
 - 作者主页：[丿虎师傅](https://space.bilibili.com/484575832)（B 站）
-- 上游与创作方式：投稿者声明原创并确认有权公开分发；PNG 内嵌本地 ComfyUI 生成参数，角色为投稿者自设的白发猫耳少女（黄色卫衣），非既有作品角色。
+- 上游与创作方式：投稿者声明原创并确认有权公开分发；v1.0.1 的 PNG 内嵌本地 ComfyUI 生成参数，v1.1.0 的 GIF 由 832×832 原始 PNG 经 MiniMax H3 FL2VA 首帧图生视频 → 抽帧 → 抠透明 → GIF 制作；角色为投稿者自设的白发猫耳少女（黄色卫衣），非既有作品角色。
 - 许可标记：`CC-BY-NC-SA-4.0`（署名、非商业、相同方式共享）。
-- 维护说明：含 31 张米黄底无字 PNG（30 张 832×832 表情 + 1 张 1024×1024 角色参考原图），覆盖全部六大情绪桶（happy 6、daily 4、sad 4、angry 3、surprised 3、confused 2，另有 shy 2 与 like・sleep・morning・work・see・meow・givemoney 各 1）。保留投稿图片原始字节，仅重建 `index.db` / `manifest.json` 与预览；投稿原 `index.db` 的 tag 全是包名 `baise-maoniang`，已按画面重标为 14 个情绪 tag 并把文件移入 `memes/<tag>/`；使用 `scripts/build-pack.mjs --denoise --enrich` 升级 Schema v2（31/31 `use_when`，全库无高频模板词）。与本地参考语料 1,709 张（仓库 23 个图库预览、已装 4 个图库、内置图库）逐字节 + dHash 比对无重复。v1.0.1：按投稿人在 issue #21 确认，正式名称由「白猫娘表情包」改为「NEKO」，补充作者主页 B 站「丿虎师傅」；仅更新 `manifest.json` 的名称/版本/标签/署名与索引外的元数据，31 张图片与 `index.db` 与 v1.0.0 逐字节一致。发布 ZIP 16951492 bytes，sha256 `90d6977f3fe5442fefc10cd62649cd294183073ceb09b50cc2e2237e24429738`。
+- 维护说明：v1.0.0 收录 31 张米黄底无字 PNG（30 张 832×832 表情 + 1 张 1024×1024 角色参考原图），覆盖全部六大情绪桶（happy 6、daily 4、sad 4、angry 3、surprised 3、confused 2，另有 shy 2 与 like・sleep・morning・work・see・meow・givemoney 各 1）。保留 v1.0.0 投稿图片原始字节，仅重建 `index.db` / `manifest.json` 与预览；投稿原 `index.db` 的 tag 全是包名 `baise-maoniang`，已按画面重标为 14 个情绪 tag 并把文件移入 `memes/<tag>/`；使用 `scripts/build-pack.mjs --denoise --enrich` 升级 Schema v2（31/31 `use_when`，全库无高频模板词）。与当时本地参考语料 1,709 张逐字节 + dHash 比对无重复。v1.0.1：按投稿人在 issue #21 确认，正式名称由「白猫娘表情包」改为「NEKO」，补充作者主页 B 站「丿虎师傅」；仅更新 `manifest.json` 的名称/版本/标签/署名与索引外的元数据，31 张图片与 `index.db` 与 v1.0.0 逐字节一致，发布 ZIP 16951492 bytes，sha256 `90d6977f3fe5442fefc10cd62649cd294183073ceb09b50cc2e2237e24429738`。
+  v1.1.0（[issue #23](https://github.com/yyh-001/dsh-meme-packs/issues/23)）：整体替换为 61 张 240×240 GIF 动图——01–30 由 v1.0.1 的 832×832 PNG 动画化（caption / keywords / use_when 与 v1.0.1 一致），新增 31–61 共 31 张，原 00 参考原图随旧版移除；沿用 14 个情绪 tag（happy 13、daily 12、sad 6、surprised 6、angry 4、confused 3、shy 3、like 3、sleep 5、morning 2、work 1、meow 1、see 1、givemoney 1）。投稿原包实测为 25fps、每张 63–124 帧（仅 31「在吗」为 124 帧，不是统一 124 帧 / 24fps）、256 色全局调色板 + 部分帧编码；其中 31「在吗」为作者有意保留的米黄门框场景底，其余 60 张透明底。按仓库动态包约定与既有 GIF 包一致，将全部 61 张转码为 15fps / 128 色 / 整帧 / 无全局调色板并保留透明通道（`-gifflags -offsetting-transdiff -global_palette false`）；`scripts/build-pack.mjs --denoise --enrich` 重建 Schema v2 `index.db`（61/61 `use_when`，无字贴纸 `ocr_text` 为空，无高频模板词）与 `manifest.json`，更新 61 张 256×256 缩略图与 2048×2048 总览预览。与本地参考语料 1,772 个文件（仓库全部预览、已装 4 个图库、内置 24 张、旧版源图）逐字节 + dHash 比对，无跨包重复；dHash 命中仅旧版 `baise-maoniang` 同源演化与同角色相似姿势，包内最近均为同角色不同动作或有意配色变体（逐张目检，非重复）。发布 ZIP 72844453 bytes，sha256 `4d87ea4ff5b1ab84b954c595a6664a8413341b1499a5b3c691d8c19f18ee7e96`。
 - 说明：权利人如不希望作品在此分发，可提 issue 要求下架。
 
 ## 2026-12 Schema v2 检索优化批量维护记录

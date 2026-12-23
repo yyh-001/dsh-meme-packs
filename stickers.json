@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T07:33:17Z",
+  "updatedAt": "2026-12-23T15:58:04Z",
   "about": "每条记录是一张表情。用 name、description、text、keywords、useWhen、search 检索。name 是画面内容的短名，也是预览文件名。path 是当前图库包里的原文件。imageUrl 有值时可以直接取图发送。",
   "packs": {
     "official-001": {
@@ -143,9 +143,9 @@
     },
     "baise-maoniang": {
       "name": "NEKO",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "license": "CC-BY-NC-SA-4.0",
-      "archiveUrl": "https://github.com/yyh-001/dsh-meme-packs/releases/download/baise-maoniang-v1.0.1/baise-maoniang-v1.0.1.zip"
+      "archiveUrl": "https://github.com/yyh-001/dsh-meme-packs/releases/download/baise-maoniang-v1.1.0/baise-maoniang-v1.1.0.zip"
     }
   },
   "stickers": [
@@ -33254,10 +33254,10 @@
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/gemini-chibi/%E9%BB%91%E7%BA%BF%E6%97%A0%E8%AF%AD.jpg"
     },
     {
-      "id": "baise-maoniang/memes/angry/11_shengqi.png",
+      "id": "baise-maoniang/memes/angry/11_shengqi.gif",
       "pack": "baise-maoniang",
       "name": "生气了",
-      "file": "11_shengqi.png",
+      "file": "11_shengqi.gif",
       "tag": "angry",
       "description": "白猫娘头顶冒出怒气符号，鼓脸咬牙，周围蒸汽直冒",
       "text": "",
@@ -33274,17 +33274,17 @@
         "被气到想发火时",
         "对离谱发言表示强烈不满时"
       ],
-      "path": "memes/angry/11_shengqi.png",
+      "path": "memes/angry/11_shengqi.gif",
       "caption": "白猫娘头顶冒出怒气符号，鼓脸咬牙，周围蒸汽直冒",
       "search": "生气了 白猫娘头顶冒出怒气符号，鼓脸咬牙，周围蒸汽直冒  生气 愤怒 鼓脸 怒气 不爽 气鼓鼓 炸毛 被气到想发火时 对离谱发言表示强烈不满时 angry",
       "preview": "previews/baise-maoniang/生气了.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%94%9F%E6%B0%94%E4%BA%86.jpg"
     },
     {
-      "id": "baise-maoniang/memes/angry/22_xianqi.png",
+      "id": "baise-maoniang/memes/angry/22_xianqi.gif",
       "pack": "baise-maoniang",
       "name": "嫌弃",
-      "file": "22_xianqi.png",
+      "file": "22_xianqi.gif",
       "tag": "angry",
       "description": "白猫娘半睁眼侧目瞟过来，一脸嫌弃地摆手赶人",
       "text": "",
@@ -33300,17 +33300,17 @@
         "对离谱发言表示嫌弃时",
         "想让对方离远点时"
       ],
-      "path": "memes/angry/22_xianqi.png",
+      "path": "memes/angry/22_xianqi.gif",
       "caption": "白猫娘半睁眼侧目瞟过来，一脸嫌弃地摆手赶人",
       "search": "嫌弃 白猫娘半睁眼侧目瞟过来，一脸嫌弃地摆手赶人  嫌弃 鄙视 侧目 不理 嫌 白眼 对离谱发言表示嫌弃时 想让对方离远点时 angry",
       "preview": "previews/baise-maoniang/嫌弃.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%AB%8C%E5%BC%83.jpg"
     },
     {
-      "id": "baise-maoniang/memes/angry/26_jujue.png",
+      "id": "baise-maoniang/memes/angry/26_jujue.gif",
       "pack": "baise-maoniang",
       "name": "拒绝",
-      "file": "26_jujue.png",
+      "file": "26_jujue.gif",
       "tag": "angry",
       "description": "白猫娘双手交叉比叉，两边各一个红叉，板着脸摇头",
       "text": "",
@@ -33327,17 +33327,41 @@
         "明确拒绝对方要求时",
         "表示方案不行时"
       ],
-      "path": "memes/angry/26_jujue.png",
+      "path": "memes/angry/26_jujue.gif",
       "caption": "白猫娘双手交叉比叉，两边各一个红叉，板着脸摇头",
       "search": "拒绝 白猫娘双手交叉比叉，两边各一个红叉，板着脸摇头  拒绝 不行 不可以 不要 反对 摇头 打叉 明确拒绝对方要求时 表示方案不行时 angry",
       "preview": "previews/baise-maoniang/拒绝.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%8B%92%E7%BB%9D.jpg"
     },
     {
-      "id": "baise-maoniang/memes/confused/12_yihuo.png",
+      "id": "baise-maoniang/memes/angry/43_rangkai.gif",
+      "pack": "baise-maoniang",
+      "name": "让开",
+      "file": "43_rangkai.gif",
+      "tag": "angry",
+      "description": "白猫娘抬手不耐烦地挥开，皱着眉把人赶到一边",
+      "text": "",
+      "keywords": [
+        "让开",
+        "别挡道",
+        "一边去",
+        "走开"
+      ],
+      "useWhen": [
+        "让人别挡路时",
+        "开玩笑赶人"
+      ],
+      "path": "memes/angry/43_rangkai.gif",
+      "caption": "白猫娘抬手不耐烦地挥开，皱着眉把人赶到一边",
+      "search": "让开 白猫娘抬手不耐烦地挥开，皱着眉把人赶到一边  让开 别挡道 一边去 走开 让人别挡路时 开玩笑赶人 angry",
+      "preview": "previews/baise-maoniang/让开.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E8%AE%A9%E5%BC%80.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/confused/12_yihuo.gif",
       "pack": "baise-maoniang",
       "name": "疑惑",
-      "file": "12_yihuo.png",
+      "file": "12_yihuo.gif",
       "tag": "confused",
       "description": "白猫娘歪头看过来，头顶一个大问号，脸颊挂着一滴汗",
       "text": "",
@@ -33354,17 +33378,17 @@
         "看不懂对方在说什么时",
         "遇到离谱操作一脸问号时"
       ],
-      "path": "memes/confused/12_yihuo.png",
+      "path": "memes/confused/12_yihuo.gif",
       "caption": "白猫娘歪头看过来，头顶一个大问号，脸颊挂着一滴汗",
       "search": "疑惑 白猫娘歪头看过来，头顶一个大问号，脸颊挂着一滴汗  疑惑 问号 不懂 困惑 疑问 歪头 满头问号 看不懂对方在说什么时 遇到离谱操作一脸问号时 confused",
       "preview": "previews/baise-maoniang/疑惑.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%96%91%E6%83%91.jpg"
     },
     {
-      "id": "baise-maoniang/memes/confused/25_sikao.png",
+      "id": "baise-maoniang/memes/confused/25_sikao.gif",
       "pack": "baise-maoniang",
       "name": "思考",
-      "file": "25_sikao.png",
+      "file": "25_sikao.gif",
       "tag": "confused",
       "description": "白猫娘手托下巴抬眼望天，头顶一个小问号，认真地想",
       "text": "",
@@ -33380,44 +33404,41 @@
         "对方提问自己要想想时",
         "被问到难点需要时间时"
       ],
-      "path": "memes/confused/25_sikao.png",
+      "path": "memes/confused/25_sikao.gif",
       "caption": "白猫娘手托下巴抬眼望天，头顶一个小问号，认真地想",
       "search": "思考 白猫娘手托下巴抬眼望天，头顶一个小问号，认真地想  思考 想一想 托腮 琢磨 考虑 让我想想 对方提问自己要想想时 被问到难点需要时间时 confused",
       "preview": "previews/baise-maoniang/思考.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%80%9D%E8%80%83.jpg"
     },
     {
-      "id": "baise-maoniang/memes/daily/00_参考原图.png",
+      "id": "baise-maoniang/memes/confused/45_fadai.gif",
       "pack": "baise-maoniang",
-      "name": "参考原图",
-      "file": "00_参考原图.png",
-      "tag": "daily",
-      "description": "白猫娘角色参考原图，白发猫耳少女穿米黄卫衣，眨眼竖大拇指",
+      "name": "发呆",
+      "file": "45_fadai.gif",
+      "tag": "confused",
+      "description": "白猫娘托着腮直勾勾发呆，眼神放空",
       "text": "",
       "keywords": [
-        "参考图",
-        "设定",
-        "立绘",
-        "竖拇指",
-        "点赞",
-        "白猫娘",
-        "猫耳"
+        "发呆",
+        "放空",
+        "走神",
+        "呆住",
+        "愣住"
       ],
       "useWhen": [
-        "介绍角色形象和设定时",
-        "想竖大拇指夸人时"
+        "脑子空了不知道干嘛时"
       ],
-      "path": "memes/daily/00_参考原图.png",
-      "caption": "白猫娘角色参考原图，白发猫耳少女穿米黄卫衣，眨眼竖大拇指",
-      "search": "参考原图 白猫娘角色参考原图，白发猫耳少女穿米黄卫衣，眨眼竖大拇指  参考图 设定 立绘 竖拇指 点赞 白猫娘 猫耳 介绍角色形象和设定时 想竖大拇指夸人时 daily",
-      "preview": "previews/baise-maoniang/参考原图.jpg",
-      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE.jpg"
+      "path": "memes/confused/45_fadai.gif",
+      "caption": "白猫娘托着腮直勾勾发呆，眼神放空",
+      "search": "发呆 白猫娘托着腮直勾勾发呆，眼神放空  发呆 放空 走神 呆住 愣住 脑子空了不知道干嘛时 confused",
+      "preview": "previews/baise-maoniang/发呆.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%8F%91%E5%91%86.jpg"
     },
     {
-      "id": "baise-maoniang/memes/daily/01_xingba.png",
+      "id": "baise-maoniang/memes/daily/01_xingba.gif",
       "pack": "baise-maoniang",
       "name": "行吧",
-      "file": "01_xingba.png",
+      "file": "01_xingba.gif",
       "tag": "daily",
       "description": "白猫娘半睁着眼一脸疲惫，脸侧挂着汗滴，摆出「行吧随便吧」的死鱼表情",
       "text": "",
@@ -33434,17 +33455,17 @@
         "被安排离谱任务只能认命时",
         "对方说了没法接的话表示无语时"
       ],
-      "path": "memes/daily/01_xingba.png",
+      "path": "memes/daily/01_xingba.gif",
       "caption": "白猫娘半睁着眼一脸疲惫，脸侧挂着汗滴，摆出「行吧随便吧」的死鱼表情",
       "search": "行吧 白猫娘半睁着眼一脸疲惫，脸侧挂着汗滴，摆出「行吧随便吧」的死鱼表情  行吧 无奈 无语 妥协 疲惫 摆烂 麻木 被安排离谱任务只能认命时 对方说了没法接的话表示无语时 daily",
       "preview": "previews/baise-maoniang/行吧.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E8%A1%8C%E5%90%A7.jpg"
     },
     {
-      "id": "baise-maoniang/memes/daily/03_moyu.png",
+      "id": "baise-maoniang/memes/daily/03_moyu.gif",
       "pack": "baise-maoniang",
       "name": "摸鱼",
-      "file": "03_moyu.png",
+      "file": "03_moyu.gif",
       "tag": "daily",
       "description": "白猫娘趴着闭眼睡着，头顶冒 ZZZ，偷懒躺平摸鱼",
       "text": "",
@@ -33460,17 +33481,17 @@
         "上班时间想偷懒时",
         "对方认真干活自己躺平时"
       ],
-      "path": "memes/daily/03_moyu.png",
+      "path": "memes/daily/03_moyu.gif",
       "caption": "白猫娘趴着闭眼睡着，头顶冒 ZZZ，偷懒躺平摸鱼",
       "search": "摸鱼 白猫娘趴着闭眼睡着，头顶冒 ZZZ，偷懒躺平摸鱼  摸鱼 偷懒 休息 躺平 犯困 睡觉 上班时间想偷懒时 对方认真干活自己躺平时 daily",
       "preview": "previews/baise-maoniang/摸鱼.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%91%B8%E9%B1%BC.jpg"
     },
     {
-      "id": "baise-maoniang/memes/daily/10_xingba_v3.png",
+      "id": "baise-maoniang/memes/daily/10_xingba_v3.gif",
       "pack": "baise-maoniang",
       "name": "摆烂",
-      "file": "10_xingba_v3.png",
+      "file": "10_xingba_v3.gif",
       "tag": "daily",
       "description": "白猫娘侧躺闭眼傻笑，粉色花瓣飘起，彻底释然摆烂",
       "text": "",
@@ -33486,17 +33507,239 @@
         "彻底放弃挣扎时",
         "劝对方别卷了一起摆烂时"
       ],
-      "path": "memes/daily/10_xingba_v3.png",
+      "path": "memes/daily/10_xingba_v3.gif",
       "caption": "白猫娘侧躺闭眼傻笑，粉色花瓣飘起，彻底释然摆烂",
       "search": "摆烂 白猫娘侧躺闭眼傻笑，粉色花瓣飘起，彻底释然摆烂  行吧 摆烂 躺平 释然 算了 无所谓 彻底放弃挣扎时 劝对方别卷了一起摆烂时 daily",
       "preview": "previews/baise-maoniang/摆烂.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%91%86%E7%83%82.jpg"
     },
     {
-      "id": "baise-maoniang/memes/givemoney/30_yaoqian.png",
+      "id": "baise-maoniang/memes/daily/31_zaima.gif",
+      "pack": "baise-maoniang",
+      "name": "在吗",
+      "file": "31_zaima.gif",
+      "tag": "daily",
+      "description": "白猫娘从门后探出半个身子，歪头看过来，抬手打招呼",
+      "text": "",
+      "keywords": [
+        "在吗",
+        "在不在",
+        "探头",
+        "打招呼",
+        "有人吗"
+      ],
+      "useWhen": [
+        "想问对方在不在时",
+        "开话题前先戳一下"
+      ],
+      "path": "memes/daily/31_zaima.gif",
+      "caption": "白猫娘从门后探出半个身子，歪头看过来，抬手打招呼",
+      "search": "在吗 白猫娘从门后探出半个身子，歪头看过来，抬手打招呼  在吗 在不在 探头 打招呼 有人吗 想问对方在不在时 开话题前先戳一下 daily",
+      "preview": "previews/baise-maoniang/在吗.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%9C%A8%E5%90%97.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/daily/33_gaoci.gif",
+      "pack": "baise-maoniang",
+      "name": "告辞",
+      "file": "33_gaoci.gif",
+      "tag": "daily",
+      "description": "白猫娘抬手挥别，转身要走，笑着道别",
+      "text": "",
+      "keywords": [
+        "告辞",
+        "再见",
+        "拜拜",
+        "走了",
+        "溜了"
+      ],
+      "useWhen": [
+        "要结束聊天离开时",
+        "说再见时"
+      ],
+      "path": "memes/daily/33_gaoci.gif",
+      "caption": "白猫娘抬手挥别，转身要走，笑着道别",
+      "search": "告辞 白猫娘抬手挥别，转身要走，笑着道别  告辞 再见 拜拜 走了 溜了 要结束聊天离开时 说再见时 daily",
+      "preview": "previews/baise-maoniang/告辞.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%91%8A%E8%BE%9E.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/daily/38_shoudao.gif",
+      "pack": "baise-maoniang",
+      "name": "收到",
+      "file": "38_shoudao.gif",
+      "tag": "daily",
+      "description": "白猫娘点头比出 OK 手势，一脸自信地笑",
+      "text": "",
+      "keywords": [
+        "收到",
+        "知道了",
+        "OK",
+        "明白",
+        "好的"
+      ],
+      "useWhen": [
+        "确认收到消息时",
+        "表示明白"
+      ],
+      "path": "memes/daily/38_shoudao.gif",
+      "caption": "白猫娘点头比出 OK 手势，一脸自信地笑",
+      "search": "收到 白猫娘点头比出 OK 手势，一脸自信地笑  收到 知道了 OK 明白 好的 确认收到消息时 表示明白 daily",
+      "preview": "previews/baise-maoniang/收到.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%94%B6%E5%88%B0.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/daily/41_dengdeng.gif",
+      "pack": "baise-maoniang",
+      "name": "等等",
+      "file": "41_dengdeng.gif",
+      "tag": "daily",
+      "description": "白猫娘伸手向前做出「停」的手势，张嘴着急喊",
+      "text": "",
+      "keywords": [
+        "等等",
+        "等一下",
+        "停",
+        "慢着",
+        "且慢"
+      ],
+      "useWhen": [
+        "叫住对方时",
+        "想说等一下"
+      ],
+      "path": "memes/daily/41_dengdeng.gif",
+      "caption": "白猫娘伸手向前做出「停」的手势，张嘴着急喊",
+      "search": "等等 白猫娘伸手向前做出「停」的手势，张嘴着急喊  等等 等一下 停 慢着 且慢 叫住对方时 想说等一下 daily",
+      "preview": "previews/baise-maoniang/等等.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%AD%89%E7%AD%89.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/daily/49_jingli.gif",
+      "pack": "baise-maoniang",
+      "name": "敬礼",
+      "file": "49_jingli.gif",
+      "tag": "daily",
+      "description": "白猫娘抬手到额头敬礼，表情认真",
+      "text": "",
+      "keywords": [
+        "敬礼",
+        "收到",
+        "遵命",
+        "保证完成"
+      ],
+      "useWhen": [
+        "接受任务时",
+        "表示遵命"
+      ],
+      "path": "memes/daily/49_jingli.gif",
+      "caption": "白猫娘抬手到额头敬礼，表情认真",
+      "search": "敬礼 白猫娘抬手到额头敬礼，表情认真  敬礼 收到 遵命 保证完成 接受任务时 表示遵命 daily",
+      "preview": "previews/baise-maoniang/敬礼.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%95%AC%E7%A4%BC.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/daily/53_jushou.gif",
+      "pack": "baise-maoniang",
+      "name": "举手",
+      "file": "53_jushou.gif",
+      "tag": "daily",
+      "description": "白猫娘高高举起一只手，笑着",
+      "text": "",
+      "keywords": [
+        "举手",
+        "我来",
+        "报名",
+        "提问"
+      ],
+      "useWhen": [
+        "要发言时",
+        "想报名时"
+      ],
+      "path": "memes/daily/53_jushou.gif",
+      "caption": "白猫娘高高举起一只手，笑着",
+      "search": "举手 白猫娘高高举起一只手，笑着  举手 我来 报名 提问 要发言时 想报名时 daily",
+      "preview": "previews/baise-maoniang/举手.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E4%B8%BE%E6%89%8B.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/daily/54_chuochuo.gif",
+      "pack": "baise-maoniang",
+      "name": "戳戳",
+      "file": "54_chuochuo.gif",
+      "tag": "daily",
+      "description": "白猫娘伸出一根手指戳过来，好奇地看",
+      "text": "",
+      "keywords": [
+        "戳戳",
+        "戳一下",
+        "试探",
+        "戳"
+      ],
+      "useWhen": [
+        "戳对方时",
+        "想引起注意"
+      ],
+      "path": "memes/daily/54_chuochuo.gif",
+      "caption": "白猫娘伸出一根手指戳过来，好奇地看",
+      "search": "戳戳 白猫娘伸出一根手指戳过来，好奇地看  戳戳 戳一下 试探 戳 戳对方时 想引起注意 daily",
+      "preview": "previews/baise-maoniang/戳戳.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%88%B3%E6%88%B3.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/daily/56_enen.gif",
+      "pack": "baise-maoniang",
+      "name": "嗯嗯",
+      "file": "56_enen.gif",
+      "tag": "daily",
+      "description": "白猫娘闭着眼睛点头，笑着嗯嗯答应",
+      "text": "",
+      "keywords": [
+        "嗯嗯",
+        "好",
+        "好的",
+        "点头",
+        "同意"
+      ],
+      "useWhen": [
+        "答应对方时",
+        "表示同意"
+      ],
+      "path": "memes/daily/56_enen.gif",
+      "caption": "白猫娘闭着眼睛点头，笑着嗯嗯答应",
+      "search": "嗯嗯 白猫娘闭着眼睛点头，笑着嗯嗯答应  嗯嗯 好 好的 点头 同意 答应对方时 表示同意 daily",
+      "preview": "previews/baise-maoniang/嗯嗯.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%97%AF%E5%97%AF.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/daily/58_o.gif",
+      "pack": "baise-maoniang",
+      "name": "哦",
+      "file": "58_o.gif",
+      "tag": "daily",
+      "description": "白猫娘半睁着眼，淡淡地应一声，小嘴微张",
+      "text": "",
+      "keywords": [
+        "哦",
+        "噢",
+        "知道了",
+        "这样啊",
+        "冷淡"
+      ],
+      "useWhen": [
+        "冷淡回应时",
+        "表示不太在意"
+      ],
+      "path": "memes/daily/58_o.gif",
+      "caption": "白猫娘半睁着眼，淡淡地应一声，小嘴微张",
+      "search": "哦 白猫娘半睁着眼，淡淡地应一声，小嘴微张  哦 噢 知道了 这样啊 冷淡 冷淡回应时 表示不太在意 daily",
+      "preview": "previews/baise-maoniang/哦.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%93%A6.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/givemoney/30_yaoqian.gif",
       "pack": "baise-maoniang",
       "name": "要钱",
-      "file": "30_yaoqian.png",
+      "file": "30_yaoqian.gif",
       "tag": "givemoney",
       "description": "白猫娘星星眼捧着杯子，可怜巴巴地伸手要钱",
       "text": "",
@@ -33513,17 +33756,17 @@
         "想讨个红包时",
         "催朋友打钱请客时"
       ],
-      "path": "memes/givemoney/30_yaoqian.png",
+      "path": "memes/givemoney/30_yaoqian.gif",
       "caption": "白猫娘星星眼捧着杯子，可怜巴巴地伸手要钱",
       "search": "要钱 白猫娘星星眼捧着杯子，可怜巴巴地伸手要钱  要钱 求赞助 期待 星星眼 讨钱 打钱 赞助 想讨个红包时 催朋友打钱请客时 givemoney",
       "preview": "previews/baise-maoniang/要钱.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E8%A6%81%E9%92%B1.jpg"
     },
     {
-      "id": "baise-maoniang/memes/happy/02_haoye.png",
+      "id": "baise-maoniang/memes/happy/02_haoye.gif",
       "pack": "baise-maoniang",
       "name": "好耶",
-      "file": "02_haoye.png",
+      "file": "02_haoye.gif",
       "tag": "happy",
       "description": "白猫娘双手举高张嘴大笑，星星四散，兴奋地喊好耶",
       "text": "",
@@ -33540,17 +33783,17 @@
         "事情办成庆祝时",
         "收到好消息兴奋欢呼时"
       ],
-      "path": "memes/happy/02_haoye.png",
+      "path": "memes/happy/02_haoye.gif",
       "caption": "白猫娘双手举高张嘴大笑，星星四散，兴奋地喊好耶",
       "search": "好耶 白猫娘双手举高张嘴大笑，星星四散，兴奋地喊好耶  好耶 开心 兴奋 太棒 欢呼 举手 庆祝 事情办成庆祝时 收到好消息兴奋欢呼时 happy",
       "preview": "previews/baise-maoniang/好耶.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%A5%BD%E8%80%B6.jpg"
     },
     {
-      "id": "baise-maoniang/memes/happy/05_wenle_pink.png",
+      "id": "baise-maoniang/memes/happy/05_wenle_pink.gif",
       "pack": "baise-maoniang",
       "name": "稳了粉衣",
-      "file": "05_wenle_pink.png",
+      "file": "05_wenle_pink.gif",
       "tag": "happy",
       "description": "白猫娘穿粉色卫衣，眨眼竖起大拇指，一脸稳了的得意",
       "text": "",
@@ -33567,17 +33810,17 @@
         "答应事情让对方放心时",
         "表示任务没问题时"
       ],
-      "path": "memes/happy/05_wenle_pink.png",
+      "path": "memes/happy/05_wenle_pink.gif",
       "caption": "白猫娘穿粉色卫衣，眨眼竖起大拇指，一脸稳了的得意",
       "search": "稳了粉衣 白猫娘穿粉色卫衣，眨眼竖起大拇指，一脸稳了的得意  稳了 没问题 靠谱 放心 搞定 点赞 眨眼 答应事情让对方放心时 表示任务没问题时 happy",
       "preview": "previews/baise-maoniang/稳了粉衣.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%A8%B3%E4%BA%86%E7%B2%89%E8%A1%A3.jpg"
     },
     {
-      "id": "baise-maoniang/memes/happy/06_wenle_red.png",
+      "id": "baise-maoniang/memes/happy/06_wenle_red.gif",
       "pack": "baise-maoniang",
       "name": "稳了红瞳",
-      "file": "06_wenle_red.png",
+      "file": "06_wenle_red.gif",
       "tag": "happy",
       "description": "白猫娘红色猫耳内衬配红瞳，眨眼竖大拇指，自信满满",
       "text": "",
@@ -33593,17 +33836,17 @@
         "胸有成竹承诺帮忙时",
         "夸自己靠谱时"
       ],
-      "path": "memes/happy/06_wenle_red.png",
+      "path": "memes/happy/06_wenle_red.gif",
       "caption": "白猫娘红色猫耳内衬配红瞳，眨眼竖大拇指，自信满满",
       "search": "稳了红瞳 白猫娘红色猫耳内衬配红瞳，眨眼竖大拇指，自信满满  稳了 没问题 靠谱 自信 点赞 红瞳 胸有成竹承诺帮忙时 夸自己靠谱时 happy",
       "preview": "previews/baise-maoniang/稳了红瞳.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%A8%B3%E4%BA%86%E7%BA%A2%E7%9E%B3.jpg"
     },
     {
-      "id": "baise-maoniang/memes/happy/09_wenle_v2.png",
+      "id": "baise-maoniang/memes/happy/09_wenle_v2.gif",
       "pack": "baise-maoniang",
       "name": "稳了绿瞳",
-      "file": "09_wenle_v2.png",
+      "file": "09_wenle_v2.gif",
       "tag": "happy",
       "description": "白猫娘绿瞳眨眼竖大拇指，嘴角带笑，温柔的稳了",
       "text": "",
@@ -33619,17 +33862,17 @@
         "温柔回应对方请求时",
         "表示一切顺利时"
       ],
-      "path": "memes/happy/09_wenle_v2.png",
+      "path": "memes/happy/09_wenle_v2.gif",
       "caption": "白猫娘绿瞳眨眼竖大拇指，嘴角带笑，温柔的稳了",
       "search": "稳了绿瞳 白猫娘绿瞳眨眼竖大拇指，嘴角带笑，温柔的稳了  稳了 没问题 靠谱 放心 温柔 点赞 温柔回应对方请求时 表示一切顺利时 happy",
       "preview": "previews/baise-maoniang/稳了绿瞳.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%A8%B3%E4%BA%86%E7%BB%BF%E7%9E%B3.jpg"
     },
     {
-      "id": "baise-maoniang/memes/happy/24_jingxi.png",
+      "id": "baise-maoniang/memes/happy/24_jingxi.gif",
       "pack": "baise-maoniang",
       "name": "惊喜",
-      "file": "24_jingxi.png",
+      "file": "24_jingxi.gif",
       "tag": "happy",
       "description": "白猫娘原地跳起来张嘴欢呼，星星眼闪闪，脚下冒出一圈光",
       "text": "",
@@ -33646,17 +33889,17 @@
         "收到意外的好消息时",
         "看到惊喜场面时"
       ],
-      "path": "memes/happy/24_jingxi.png",
+      "path": "memes/happy/24_jingxi.gif",
       "caption": "白猫娘原地跳起来张嘴欢呼，星星眼闪闪，脚下冒出一圈光",
       "search": "惊喜 白猫娘原地跳起来张嘴欢呼，星星眼闪闪，脚下冒出一圈光  惊喜 惊叹 哇 太棒了 星星眼 跳 开心 收到意外的好消息时 看到惊喜场面时 happy",
       "preview": "previews/baise-maoniang/惊喜.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%83%8A%E5%96%9C.jpg"
     },
     {
-      "id": "baise-maoniang/memes/happy/28_deyi.png",
+      "id": "baise-maoniang/memes/happy/28_deyi.gif",
       "pack": "baise-maoniang",
       "name": "得意",
-      "file": "28_deyi.png",
+      "file": "28_deyi.gif",
       "tag": "happy",
       "description": "白猫娘闭眼笑，双拳握紧举在胸前，身后星星乱闪",
       "text": "",
@@ -33672,17 +33915,190 @@
         "完成得意之事想被夸时",
         "炫耀成果时"
       ],
-      "path": "memes/happy/28_deyi.png",
+      "path": "memes/happy/28_deyi.gif",
       "caption": "白猫娘闭眼笑，双拳握紧举在胸前，身后星星乱闪",
       "search": "得意 白猫娘闭眼笑，双拳握紧举在胸前，身后星星乱闪  得意 骄傲 自豪 满足 哼哼 厉害吧 完成得意之事想被夸时 炫耀成果时 happy",
       "preview": "previews/baise-maoniang/得意.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%BE%97%E6%84%8F.jpg"
     },
     {
-      "id": "baise-maoniang/memes/like/15_bixin.png",
+      "id": "baise-maoniang/memes/happy/32_xiexie.gif",
+      "pack": "baise-maoniang",
+      "name": "谢谢",
+      "file": "32_xiexie.gif",
+      "tag": "happy",
+      "description": "白猫娘双手合在胸前微微鞠躬，闭眼笑着道谢",
+      "text": "",
+      "keywords": [
+        "谢谢",
+        "感谢",
+        "多谢",
+        "鞠躬",
+        "谢啦"
+      ],
+      "useWhen": [
+        "受到帮助时",
+        "表达感谢时"
+      ],
+      "path": "memes/happy/32_xiexie.gif",
+      "caption": "白猫娘双手合在胸前微微鞠躬，闭眼笑着道谢",
+      "search": "谢谢 白猫娘双手合在胸前微微鞠躬，闭眼笑着道谢  谢谢 感谢 多谢 鞠躬 谢啦 受到帮助时 表达感谢时 happy",
+      "preview": "previews/baise-maoniang/谢谢.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E8%B0%A2%E8%B0%A2.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/happy/34_jiayou.gif",
+      "pack": "baise-maoniang",
+      "name": "加油",
+      "file": "34_jiayou.gif",
+      "tag": "happy",
+      "description": "白猫娘握紧双拳举拳打气，眼神坚定地笑",
+      "text": "",
+      "keywords": [
+        "加油",
+        "打气",
+        "冲",
+        "一定行",
+        "你可以的"
+      ],
+      "useWhen": [
+        "给对方打气时",
+        "自己表态要努力时"
+      ],
+      "path": "memes/happy/34_jiayou.gif",
+      "caption": "白猫娘握紧双拳举拳打气，眼神坚定地笑",
+      "search": "加油 白猫娘握紧双拳举拳打气，眼神坚定地笑  加油 打气 冲 一定行 你可以的 给对方打气时 自己表态要努力时 happy",
+      "preview": "previews/baise-maoniang/加油.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%8A%A0%E6%B2%B9.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/happy/36_guzhang.gif",
+      "pack": "baise-maoniang",
+      "name": "鼓掌",
+      "file": "36_guzhang.gif",
+      "tag": "happy",
+      "description": "白猫娘双手拍在一起鼓掌，闭眼笑得开心",
+      "text": "",
+      "keywords": [
+        "鼓掌",
+        "好厉害",
+        "叫好",
+        "太棒了"
+      ],
+      "useWhen": [
+        "夸奖对方时",
+        "为对方叫好时"
+      ],
+      "path": "memes/happy/36_guzhang.gif",
+      "caption": "白猫娘双手拍在一起鼓掌，闭眼笑得开心",
+      "search": "鼓掌 白猫娘双手拍在一起鼓掌，闭眼笑得开心  鼓掌 好厉害 叫好 太棒了 夸奖对方时 为对方叫好时 happy",
+      "preview": "previews/baise-maoniang/鼓掌.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E9%BC%93%E6%8E%8C.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/happy/42_chongya.gif",
+      "pack": "baise-maoniang",
+      "name": "冲鸭",
+      "file": "42_chongya.gif",
+      "tag": "happy",
+      "description": "白猫娘弯腰向前冲，挥着拳头，一脸兴奋",
+      "text": "",
+      "keywords": [
+        "冲鸭",
+        "冲",
+        "上呀",
+        "出发",
+        "干"
+      ],
+      "useWhen": [
+        "喊口号打气时",
+        "出发前"
+      ],
+      "path": "memes/happy/42_chongya.gif",
+      "caption": "白猫娘弯腰向前冲，挥着拳头，一脸兴奋",
+      "search": "冲鸭 白猫娘弯腰向前冲，挥着拳头，一脸兴奋  冲鸭 冲 上呀 出发 干 喊口号打气时 出发前 happy",
+      "preview": "previews/baise-maoniang/冲鸭.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%86%B2%E9%B8%AD.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/happy/44_bianshen.gif",
+      "pack": "baise-maoniang",
+      "name": "变身",
+      "file": "44_bianshen.gif",
+      "tag": "happy",
+      "description": "白猫娘摆出帅气姿势，一手举起，四周闪着光",
+      "text": "",
+      "keywords": [
+        "变身",
+        "登场",
+        "亮相",
+        "闪闪发光",
+        "帅气"
+      ],
+      "useWhen": [
+        "要开始整活时",
+        "摆 pose 时"
+      ],
+      "path": "memes/happy/44_bianshen.gif",
+      "caption": "白猫娘摆出帅气姿势，一手举起，四周闪着光",
+      "search": "变身 白猫娘摆出帅气姿势，一手举起，四周闪着光  变身 登场 亮相 闪闪发光 帅气 要开始整活时 摆 pose 时 happy",
+      "preview": "previews/baise-maoniang/变身.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%8F%98%E8%BA%AB.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/happy/55_heihei.gif",
+      "pack": "baise-maoniang",
+      "name": "嘿嘿",
+      "file": "55_heihei.gif",
+      "tag": "happy",
+      "description": "白猫娘捂着嘴偷笑，一脸坏笑，手背在身后",
+      "text": "",
+      "keywords": [
+        "嘿嘿",
+        "坏笑",
+        "偷笑",
+        "会心一笑"
+      ],
+      "useWhen": [
+        "偷乐时",
+        "有点小坏心思"
+      ],
+      "path": "memes/happy/55_heihei.gif",
+      "caption": "白猫娘捂着嘴偷笑，一脸坏笑，手背在身后",
+      "search": "嘿嘿 白猫娘捂着嘴偷笑，一脸坏笑，手背在身后  嘿嘿 坏笑 偷笑 会心一笑 偷乐时 有点小坏心思 happy",
+      "preview": "previews/baise-maoniang/嘿嘿.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%98%BF%E5%98%BF.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/happy/60_ye.gif",
+      "pack": "baise-maoniang",
+      "name": "耶",
+      "file": "60_ye.gif",
+      "tag": "happy",
+      "description": "白猫娘比出 V 字手势，开心地跳起来，笑着",
+      "text": "",
+      "keywords": [
+        "耶",
+        "V",
+        "胜利",
+        "太好了",
+        "开心"
+      ],
+      "useWhen": [
+        "庆祝成功时",
+        "高兴时"
+      ],
+      "path": "memes/happy/60_ye.gif",
+      "caption": "白猫娘比出 V 字手势，开心地跳起来，笑着",
+      "search": "耶 白猫娘比出 V 字手势，开心地跳起来，笑着  耶 V 胜利 太好了 开心 庆祝成功时 高兴时 happy",
+      "preview": "previews/baise-maoniang/耶.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E8%80%B6.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/like/15_bixin.gif",
       "pack": "baise-maoniang",
       "name": "比心",
-      "file": "15_bixin.png",
+      "file": "15_bixin.gif",
       "tag": "like",
       "description": "白猫娘双手在胸前比出爱心，爱心飘起来，眼睛闪闪发光",
       "text": "",
@@ -33698,17 +34114,66 @@
         "向对方表达喜欢感谢时",
         "撒娇卖萌时"
       ],
-      "path": "memes/like/15_bixin.png",
+      "path": "memes/like/15_bixin.gif",
       "caption": "白猫娘双手在胸前比出爱心，爱心飘起来，眼睛闪闪发光",
       "search": "比心 白猫娘双手在胸前比出爱心，爱心飘起来，眼睛闪闪发光  比心 爱心 喜欢 卖萌 爱你 爱了 向对方表达喜欢感谢时 撒娇卖萌时 like",
       "preview": "previews/baise-maoniang/比心.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%AF%94%E5%BF%83.jpg"
     },
     {
-      "id": "baise-maoniang/memes/meow/29_maozhua.png",
+      "id": "baise-maoniang/memes/like/35_baobao.gif",
+      "pack": "baise-maoniang",
+      "name": "抱抱",
+      "file": "35_baobao.gif",
+      "tag": "like",
+      "description": "白猫娘张开双臂要抱抱，笑着朝你扑过来",
+      "text": "",
+      "keywords": [
+        "抱抱",
+        "求抱",
+        "贴贴",
+        "抱一下"
+      ],
+      "useWhen": [
+        "想安慰对方时",
+        "撒娇要抱时"
+      ],
+      "path": "memes/like/35_baobao.gif",
+      "caption": "白猫娘张开双臂要抱抱，笑着朝你扑过来",
+      "search": "抱抱 白猫娘张开双臂要抱抱，笑着朝你扑过来  抱抱 求抱 贴贴 抱一下 想安慰对方时 撒娇要抱时 like",
+      "preview": "previews/baise-maoniang/抱抱.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%8A%B1%E6%8A%B1.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/like/46_motou.gif",
+      "pack": "baise-maoniang",
+      "name": "摸头",
+      "file": "46_motou.gif",
+      "tag": "like",
+      "description": "白猫娘伸手摸摸自己的头，闭眼笑着，脸颊泛红",
+      "text": "",
+      "keywords": [
+        "摸摸头",
+        "摸头",
+        "安慰",
+        "乖",
+        "好孩子"
+      ],
+      "useWhen": [
+        "安慰对方时",
+        "撒娇求摸时"
+      ],
+      "path": "memes/like/46_motou.gif",
+      "caption": "白猫娘伸手摸摸自己的头，闭眼笑着，脸颊泛红",
+      "search": "摸头 白猫娘伸手摸摸自己的头，闭眼笑着，脸颊泛红  摸摸头 摸头 安慰 乖 好孩子 安慰对方时 撒娇求摸时 like",
+      "preview": "previews/baise-maoniang/摸头.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%91%B8%E5%A4%B4.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/meow/29_maozhua.gif",
       "pack": "baise-maoniang",
       "name": "喵",
-      "file": "29_maozhua.png",
+      "file": "29_maozhua.gif",
       "tag": "meow",
       "description": "白猫娘双手比成猫爪，张嘴喵一声，粉底圆框里卖萌",
       "text": "",
@@ -33725,17 +34190,17 @@
         "想撒娇装猫叫时",
         "卖萌求关注时"
       ],
-      "path": "memes/meow/29_maozhua.png",
+      "path": "memes/meow/29_maozhua.gif",
       "caption": "白猫娘双手比成猫爪，张嘴喵一声，粉底圆框里卖萌",
       "search": "喵 白猫娘双手比成猫爪，张嘴喵一声，粉底圆框里卖萌  猫爪 喵 卖萌 可爱 爪子 喵喵 学猫叫 想撒娇装猫叫时 卖萌求关注时 meow",
       "preview": "previews/baise-maoniang/喵.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%96%B5.jpg"
     },
     {
-      "id": "baise-maoniang/memes/morning/19_zaoan.png",
+      "id": "baise-maoniang/memes/morning/19_zaoan.gif",
       "pack": "baise-maoniang",
       "name": "早安",
-      "file": "19_zaoan.png",
+      "file": "19_zaoan.gif",
       "tag": "morning",
       "description": "白猫娘挥手打招呼，笑得亮亮的，旁边一颗星星",
       "text": "",
@@ -33751,17 +34216,40 @@
         "早上跟对方问好时",
         "开启一天对话打招呼时"
       ],
-      "path": "memes/morning/19_zaoan.png",
+      "path": "memes/morning/19_zaoan.gif",
       "caption": "白猫娘挥手打招呼，笑得亮亮的，旁边一颗星星",
       "search": "早安 白猫娘挥手打招呼，笑得亮亮的，旁边一颗星星  早安 早上好 打招呼 挥手 你好 开心 早上跟对方问好时 开启一天对话打招呼时 morning",
       "preview": "previews/baise-maoniang/早安.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%97%A9%E5%AE%89.jpg"
     },
     {
-      "id": "baise-maoniang/memes/sad/04_pofang.png",
+      "id": "baise-maoniang/memes/morning/57_zaoan.gif",
+      "pack": "baise-maoniang",
+      "name": "早安2",
+      "file": "57_zaoan.gif",
+      "tag": "morning",
+      "description": "白猫娘双手举高伸懒腰，闭眼开心笑，阳光照着",
+      "text": "",
+      "keywords": [
+        "早安",
+        "早",
+        "早上好",
+        "起床啦"
+      ],
+      "useWhen": [
+        "早上打招呼时"
+      ],
+      "path": "memes/morning/57_zaoan.gif",
+      "caption": "白猫娘双手举高伸懒腰，闭眼开心笑，阳光照着",
+      "search": "早安2 白猫娘双手举高伸懒腰，闭眼开心笑，阳光照着  早安 早 早上好 起床啦 早上打招呼时 morning",
+      "preview": "previews/baise-maoniang/早安2.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%97%A9%E5%AE%892.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/sad/04_pofang.gif",
       "pack": "baise-maoniang",
       "name": "破防",
-      "file": "04_pofang.png",
+      "file": "04_pofang.gif",
       "tag": "sad",
       "description": "白猫娘放声大哭，两行眼泪流到下巴，脸垮掉破防",
       "text": "",
@@ -33778,17 +34266,17 @@
         "受委屈想哭时",
         "遇到崩溃的事情时"
       ],
-      "path": "memes/sad/04_pofang.png",
+      "path": "memes/sad/04_pofang.gif",
       "caption": "白猫娘放声大哭，两行眼泪流到下巴，脸垮掉破防",
       "search": "破防 白猫娘放声大哭，两行眼泪流到下巴，脸垮掉破防  破防 崩溃 哭了 难过 受不了 眼泪 委屈 受委屈想哭时 遇到崩溃的事情时 sad",
       "preview": "previews/baise-maoniang/破防.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%A0%B4%E9%98%B2.jpg"
     },
     {
-      "id": "baise-maoniang/memes/sad/14_yun.png",
+      "id": "baise-maoniang/memes/sad/14_yun.gif",
       "pack": "baise-maoniang",
       "name": "晕了",
-      "file": "14_yun.png",
+      "file": "14_yun.gif",
       "tag": "sad",
       "description": "白猫娘眼睛转成螺旋，头上冒圈圈，彻底晕眩懵了",
       "text": "",
@@ -33804,17 +34292,17 @@
         "消息太多脑子转不动时",
         "被对方绕晕时"
       ],
-      "path": "memes/sad/14_yun.png",
+      "path": "memes/sad/14_yun.gif",
       "caption": "白猫娘眼睛转成螺旋，头上冒圈圈，彻底晕眩懵了",
       "search": "晕了 白猫娘眼睛转成螺旋，头上冒圈圈，彻底晕眩懵了  晕 头晕 晕眩 螺旋眼 懵 转圈 消息太多脑子转不动时 被对方绕晕时 sad",
       "preview": "previews/baise-maoniang/晕了.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%99%95%E4%BA%86.jpg"
     },
     {
-      "id": "baise-maoniang/memes/sad/20_wuyu.png",
+      "id": "baise-maoniang/memes/sad/20_wuyu.gif",
       "pack": "baise-maoniang",
       "name": "无语",
-      "file": "20_wuyu.png",
+      "file": "20_wuyu.gif",
       "tag": "sad",
       "description": "白猫娘半睁死鱼眼，嘴角垮下来，脸边飘着一朵叹气小云",
       "text": "",
@@ -33830,17 +34318,17 @@
         "对方说的话让人无话可说时",
         "表示懒得回应时"
       ],
-      "path": "memes/sad/20_wuyu.png",
+      "path": "memes/sad/20_wuyu.gif",
       "caption": "白猫娘半睁死鱼眼，嘴角垮下来，脸边飘着一朵叹气小云",
       "search": "无语 白猫娘半睁死鱼眼，嘴角垮下来，脸边飘着一朵叹气小云  无语 无语了 叹气 无奈 死鱼眼 服了 对方说的话让人无话可说时 表示懒得回应时 sad",
       "preview": "previews/baise-maoniang/无语.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%97%A0%E8%AF%AD.jpg"
     },
     {
-      "id": "baise-maoniang/memes/sad/21_qiurao.png",
+      "id": "baise-maoniang/memes/sad/21_qiurao.gif",
       "pack": "baise-maoniang",
       "name": "求饶",
-      "file": "21_qiurao.png",
+      "file": "21_qiurao.gif",
       "tag": "sad",
       "description": "白猫娘双手合十哭着求饶，眼泪汪汪往下掉",
       "text": "",
@@ -33857,17 +34345,67 @@
         "撒娇认错求放过时",
         "求人办事时"
       ],
-      "path": "memes/sad/21_qiurao.png",
+      "path": "memes/sad/21_qiurao.gif",
       "caption": "白猫娘双手合十哭着求饶，眼泪汪汪往下掉",
       "search": "求饶 白猫娘双手合十哭着求饶，眼泪汪汪往下掉  求饶 拜托 求你 求求 哭泣 合十 饶了我 撒娇认错求放过时 求人办事时 sad",
       "preview": "previews/baise-maoniang/求饶.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%B1%82%E9%A5%B6.jpg"
     },
     {
-      "id": "baise-maoniang/memes/see/27_toukan.png",
+      "id": "baise-maoniang/memes/sad/39_weiqu.gif",
+      "pack": "baise-maoniang",
+      "name": "委屈",
+      "file": "39_weiqu.gif",
+      "tag": "sad",
+      "description": "白猫娘眼眶含着泪，撅着嘴，双手捏在一起，一脸委屈",
+      "text": "",
+      "keywords": [
+        "委屈",
+        "哭唧唧",
+        "可怜",
+        "求安慰",
+        "不情愿"
+      ],
+      "useWhen": [
+        "被欺负了想撒娇时",
+        "表达委屈不满"
+      ],
+      "path": "memes/sad/39_weiqu.gif",
+      "caption": "白猫娘眼眶含着泪，撅着嘴，双手捏在一起，一脸委屈",
+      "search": "委屈 白猫娘眼眶含着泪，撅着嘴，双手捏在一起，一脸委屈  委屈 哭唧唧 可怜 求安慰 不情愿 被欺负了想撒娇时 表达委屈不满 sad",
+      "preview": "previews/baise-maoniang/委屈.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%A7%94%E5%B1%88.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/sad/40_tanqi.gif",
+      "pack": "baise-maoniang",
+      "name": "叹气",
+      "file": "40_tanqi.gif",
+      "tag": "sad",
+      "description": "白猫娘闭眼叹气，手放在胸口，肩膀耷拉下来",
+      "text": "",
+      "keywords": [
+        "叹气",
+        "唉",
+        "无奈",
+        "累",
+        "心累"
+      ],
+      "useWhen": [
+        "表示无奈时",
+        "干累了吐槽时"
+      ],
+      "path": "memes/sad/40_tanqi.gif",
+      "caption": "白猫娘闭眼叹气，手放在胸口，肩膀耷拉下来",
+      "search": "叹气 白猫娘闭眼叹气，手放在胸口，肩膀耷拉下来  叹气 唉 无奈 累 心累 表示无奈时 干累了吐槽时 sad",
+      "preview": "previews/baise-maoniang/叹气.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%8F%B9%E6%B0%94.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/see/27_toukan.gif",
       "pack": "baise-maoniang",
       "name": "偷看",
-      "file": "27_toukan.png",
+      "file": "27_toukan.gif",
       "tag": "see",
       "description": "白猫娘躲在墙角只露半个身子，脸红着偷偷探头看",
       "text": "",
@@ -33883,17 +34421,17 @@
         "好奇想偷看对方在干啥时",
         "躲在一边暗中观察时"
       ],
-      "path": "memes/see/27_toukan.png",
+      "path": "memes/see/27_toukan.gif",
       "caption": "白猫娘躲在墙角只露半个身子，脸红着偷偷探头看",
       "search": "偷看 白猫娘躲在墙角只露半个身子，脸红着偷偷探头看  偷看 躲 偷瞄 探头 暗中观察 好奇 好奇想偷看对方在干啥时 躲在一边暗中观察时 see",
       "preview": "previews/baise-maoniang/偷看.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%81%B7%E7%9C%8B.jpg"
     },
     {
-      "id": "baise-maoniang/memes/shy/16_haixiu.png",
+      "id": "baise-maoniang/memes/shy/16_haixiu.gif",
       "pack": "baise-maoniang",
       "name": "害羞",
-      "file": "16_haixiu.png",
+      "file": "16_haixiu.gif",
       "tag": "shy",
       "description": "白猫娘双手捂住嘴，脸红到耳根，眼睛往旁边瞟",
       "text": "",
@@ -33909,17 +34447,17 @@
         "被夸得不好意思时",
         "想撒娇又害羞时"
       ],
-      "path": "memes/shy/16_haixiu.png",
+      "path": "memes/shy/16_haixiu.gif",
       "caption": "白猫娘双手捂住嘴，脸红到耳根，眼睛往旁边瞟",
       "search": "害羞 白猫娘双手捂住嘴，脸红到耳根，眼睛往旁边瞟  害羞 脸红 捂嘴 不好意思 羞 社恐 被夸得不好意思时 想撒娇又害羞时 shy",
       "preview": "previews/baise-maoniang/害羞.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%AE%B3%E7%BE%9E.jpg"
     },
     {
-      "id": "baise-maoniang/memes/shy/17_huachi.png",
+      "id": "baise-maoniang/memes/shy/17_huachi.gif",
       "pack": "baise-maoniang",
       "name": "花痴",
-      "file": "17_huachi.png",
+      "file": "17_huachi.gif",
       "tag": "shy",
       "description": "白猫娘眼睛变成爱心形状，双手托腮流口水，一脸花痴",
       "text": "",
@@ -33935,17 +34473,41 @@
         "看到喜欢的人犯花痴时",
         "追星上头时"
       ],
-      "path": "memes/shy/17_huachi.png",
+      "path": "memes/shy/17_huachi.gif",
       "caption": "白猫娘眼睛变成爱心形状，双手托腮流口水，一脸花痴",
       "search": "花痴 白猫娘眼睛变成爱心形状，双手托腮流口水，一脸花痴  花痴 爱心眼 迷恋 喜欢 托腮 流口水 看到喜欢的人犯花痴时 追星上头时 shy",
       "preview": "previews/baise-maoniang/花痴.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E8%8A%B1%E7%97%B4.jpg"
     },
     {
-      "id": "baise-maoniang/memes/sleep/18_shuijiao.png",
+      "id": "baise-maoniang/memes/shy/50_sajiao.gif",
+      "pack": "baise-maoniang",
+      "name": "撒娇",
+      "file": "50_sajiao.gif",
+      "tag": "shy",
+      "description": "白猫娘嘟着嘴，眼睛亮晶晶，双手托脸摇来摇去，撒娇",
+      "text": "",
+      "keywords": [
+        "撒娇",
+        "卖萌",
+        "求你啦",
+        "好不好嘛"
+      ],
+      "useWhen": [
+        "撒娇时",
+        "想让人答应时"
+      ],
+      "path": "memes/shy/50_sajiao.gif",
+      "caption": "白猫娘嘟着嘴，眼睛亮晶晶，双手托脸摇来摇去，撒娇",
+      "search": "撒娇 白猫娘嘟着嘴，眼睛亮晶晶，双手托脸摇来摇去，撒娇  撒娇 卖萌 求你啦 好不好嘛 撒娇时 想让人答应时 shy",
+      "preview": "previews/baise-maoniang/撒娇.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%92%92%E5%A8%87.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/sleep/18_shuijiao.gif",
       "pack": "baise-maoniang",
       "name": "睡觉",
-      "file": "18_shuijiao.png",
+      "file": "18_shuijiao.gif",
       "tag": "sleep",
       "description": "白猫娘抱着粉色枕头趴着睡，头顶冒 ZZZ，嘴角流口水",
       "text": "",
@@ -33962,17 +34524,112 @@
         "深夜互道晚安时",
         "困得不行想睡了时"
       ],
-      "path": "memes/sleep/18_shuijiao.png",
+      "path": "memes/sleep/18_shuijiao.gif",
       "caption": "白猫娘抱着粉色枕头趴着睡，头顶冒 ZZZ，嘴角流口水",
       "search": "睡觉 白猫娘抱着粉色枕头趴着睡，头顶冒 ZZZ，嘴角流口水  睡觉 睡眠 困 晚安 枕头 打呼 犯困 深夜互道晚安时 困得不行想睡了时 sleep",
       "preview": "previews/baise-maoniang/睡觉.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%9D%A1%E8%A7%89.jpg"
     },
     {
-      "id": "baise-maoniang/memes/surprised/07_wanle_hold.png",
+      "id": "baise-maoniang/memes/sleep/37_wanan.gif",
+      "pack": "baise-maoniang",
+      "name": "晚安",
+      "file": "37_wanan.gif",
+      "tag": "sleep",
+      "description": "白猫娘闭眼把手垫在脸侧，安睡的样子，旁边有月亮星星",
+      "text": "",
+      "keywords": [
+        "晚安",
+        "睡了",
+        "好梦",
+        "睡觉喽"
+      ],
+      "useWhen": [
+        "睡前道别时",
+        "晚上要睡了"
+      ],
+      "path": "memes/sleep/37_wanan.gif",
+      "caption": "白猫娘闭眼把手垫在脸侧，安睡的样子，旁边有月亮星星",
+      "search": "晚安 白猫娘闭眼把手垫在脸侧，安睡的样子，旁边有月亮星星  晚安 睡了 好梦 睡觉喽 睡前道别时 晚上要睡了 sleep",
+      "preview": "previews/baise-maoniang/晚安.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E6%99%9A%E5%AE%89.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/sleep/47_haqian.gif",
+      "pack": "baise-maoniang",
+      "name": "哈欠",
+      "file": "47_haqian.gif",
+      "tag": "sleep",
+      "description": "白猫娘捂着嘴打哈欠，困得眼角挂着泪",
+      "text": "",
+      "keywords": [
+        "打哈欠",
+        "困",
+        "想睡",
+        "困了"
+      ],
+      "useWhen": [
+        "犯困时",
+        "太久没睡时"
+      ],
+      "path": "memes/sleep/47_haqian.gif",
+      "caption": "白猫娘捂着嘴打哈欠，困得眼角挂着泪",
+      "search": "哈欠 白猫娘捂着嘴打哈欠，困得眼角挂着泪  打哈欠 困 想睡 困了 犯困时 太久没睡时 sleep",
+      "preview": "previews/baise-maoniang/哈欠.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%93%88%E6%AC%A0.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/sleep/51_dahaqian.gif",
+      "pack": "baise-maoniang",
+      "name": "大哈欠",
+      "file": "51_dahaqian.gif",
+      "tag": "sleep",
+      "description": "白猫娘张大嘴打哈欠，闭着眼，一手放在嘴边",
+      "text": "",
+      "keywords": [
+        "大哈欠",
+        "好困",
+        "我要睡了",
+        "困死了"
+      ],
+      "useWhen": [
+        "困到不行时"
+      ],
+      "path": "memes/sleep/51_dahaqian.gif",
+      "caption": "白猫娘张大嘴打哈欠，闭着眼，一手放在嘴边",
+      "search": "大哈欠 白猫娘张大嘴打哈欠，闭着眼，一手放在嘴边  大哈欠 好困 我要睡了 困死了 困到不行时 sleep",
+      "preview": "previews/baise-maoniang/大哈欠.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%A4%A7%E5%93%88%E6%AC%A0.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/sleep/61_haokun.gif",
+      "pack": "baise-maoniang",
+      "name": "好困",
+      "file": "61_haokun.gif",
+      "tag": "sleep",
+      "description": "白猫娘揉着眼睛，眼皮耷拉，一副没睡醒的样子",
+      "text": "",
+      "keywords": [
+        "好困",
+        "困",
+        "想睡",
+        "没睡醒"
+      ],
+      "useWhen": [
+        "没睡醒时",
+        "犯困时"
+      ],
+      "path": "memes/sleep/61_haokun.gif",
+      "caption": "白猫娘揉着眼睛，眼皮耷拉，一副没睡醒的样子",
+      "search": "好困 白猫娘揉着眼睛，眼皮耷拉，一副没睡醒的样子  好困 困 想睡 没睡醒 没睡醒时 犯困时 sleep",
+      "preview": "previews/baise-maoniang/好困.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%A5%BD%E5%9B%B0.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/surprised/07_wanle_hold.gif",
       "pack": "baise-maoniang",
       "name": "完了",
-      "file": "07_wanle_hold.png",
+      "file": "07_wanle_hold.gif",
       "tag": "surprised",
       "description": "白猫娘双手抱头，头顶落了一坨便便，惊恐瞪眼",
       "text": "",
@@ -33989,17 +34646,17 @@
         "出了岔子大事不妙时",
         "发现搞砸了时"
       ],
-      "path": "memes/surprised/07_wanle_hold.png",
+      "path": "memes/surprised/07_wanle_hold.gif",
       "caption": "白猫娘双手抱头，头顶落了一坨便便，惊恐瞪眼",
       "search": "完了 白猫娘双手抱头，头顶落了一坨便便，惊恐瞪眼  完了 糟糕 糟了 惊恐 不妙 抱头 便便 出了岔子大事不妙时 发现搞砸了时 surprised",
       "preview": "previews/baise-maoniang/完了.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%AE%8C%E4%BA%86.jpg"
     },
     {
-      "id": "baise-maoniang/memes/surprised/08_wanle_scream.png",
+      "id": "baise-maoniang/memes/surprised/08_wanle_scream.gif",
       "pack": "baise-maoniang",
       "name": "糟了",
-      "file": "08_wanle_scream.png",
+      "file": "08_wanle_scream.gif",
       "tag": "surprised",
       "description": "白猫娘捂头张嘴惊叫，瞳孔缩小满头汗，完了完了",
       "text": "",
@@ -34016,17 +34673,17 @@
         "突然发现事情坏了时",
         "被吓得惊叫时"
       ],
-      "path": "memes/surprised/08_wanle_scream.png",
+      "path": "memes/surprised/08_wanle_scream.gif",
       "caption": "白猫娘捂头张嘴惊叫，瞳孔缩小满头汗，完了完了",
       "search": "糟了 白猫娘捂头张嘴惊叫，瞳孔缩小满头汗，完了完了  完了 糟了 惊叫 恐慌 不妙 尖叫 捂头 突然发现事情坏了时 被吓得惊叫时 surprised",
       "preview": "previews/baise-maoniang/糟了.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E7%B3%9F%E4%BA%86.jpg"
     },
     {
-      "id": "baise-maoniang/memes/surprised/13_jingxia.png",
+      "id": "baise-maoniang/memes/surprised/13_jingxia.gif",
       "pack": "baise-maoniang",
       "name": "吓一跳",
-      "file": "13_jingxia.png",
+      "file": "13_jingxia.gif",
       "tag": "surprised",
       "description": "白猫娘跳起来张嘴大叫，旁边一个红色感叹号，汗滴四溅",
       "text": "",
@@ -34042,17 +34699,90 @@
         "被突然出现的东西吓到时",
         "听到离谱消息震惊时"
       ],
-      "path": "memes/surprised/13_jingxia.png",
+      "path": "memes/surprised/13_jingxia.gif",
       "caption": "白猫娘跳起来张嘴大叫，旁边一个红色感叹号，汗滴四溅",
       "search": "吓一跳 白猫娘跳起来张嘴大叫，旁边一个红色感叹号，汗滴四溅  惊吓 惊讶 吓到 跳起来 感叹号 震惊 被突然出现的东西吓到时 听到离谱消息震惊时 surprised",
       "preview": "previews/baise-maoniang/吓一跳.jpg",
       "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%90%93%E4%B8%80%E8%B7%B3.jpg"
     },
     {
-      "id": "baise-maoniang/memes/work/23_jiaban.png",
+      "id": "baise-maoniang/memes/surprised/48_haipa.gif",
+      "pack": "baise-maoniang",
+      "name": "害怕",
+      "file": "48_haipa.gif",
+      "tag": "surprised",
+      "description": "白猫娘吓得发抖，双手举到脸边，瞳孔放大，冷汗直冒",
+      "text": "",
+      "keywords": [
+        "害怕",
+        "吓人",
+        "好怕",
+        "恐怖",
+        "发抖"
+      ],
+      "useWhen": [
+        "看到吓人东西时",
+        "表示害怕"
+      ],
+      "path": "memes/surprised/48_haipa.gif",
+      "caption": "白猫娘吓得发抖，双手举到脸边，瞳孔放大，冷汗直冒",
+      "search": "害怕 白猫娘吓得发抖，双手举到脸边，瞳孔放大，冷汗直冒  害怕 吓人 好怕 恐怖 发抖 看到吓人东西时 表示害怕 surprised",
+      "preview": "previews/baise-maoniang/害怕.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%AE%B3%E6%80%95.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/surprised/52_taopao.gif",
+      "pack": "baise-maoniang",
+      "name": "逃跑",
+      "file": "52_taopao.gif",
+      "tag": "surprised",
+      "description": "白猫娘撒腿就跑，回头张望，一脸慌张，汗水甩飞",
+      "text": "",
+      "keywords": [
+        "逃跑",
+        "溜了",
+        "快跑",
+        "逃了"
+      ],
+      "useWhen": [
+        "想开溜时",
+        "遇到不想面对的事"
+      ],
+      "path": "memes/surprised/52_taopao.gif",
+      "caption": "白猫娘撒腿就跑，回头张望，一脸慌张，汗水甩飞",
+      "search": "逃跑 白猫娘撒腿就跑，回头张望，一脸慌张，汗水甩飞  逃跑 溜了 快跑 逃了 想开溜时 遇到不想面对的事 surprised",
+      "preview": "previews/baise-maoniang/逃跑.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E9%80%83%E8%B7%91.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/surprised/59_wa_.gif",
+      "pack": "baise-maoniang",
+      "name": "哇",
+      "file": "59_wa_.gif",
+      "tag": "surprised",
+      "description": "白猫娘星星眼，双手托脸，张大嘴一脸惊叹",
+      "text": "",
+      "keywords": [
+        "哇",
+        "好厉害",
+        "惊叹",
+        "哇塞",
+        "厉害"
+      ],
+      "useWhen": [
+        "看到好东西惊叹时"
+      ],
+      "path": "memes/surprised/59_wa_.gif",
+      "caption": "白猫娘星星眼，双手托脸，张大嘴一脸惊叹",
+      "search": "哇 白猫娘星星眼，双手托脸，张大嘴一脸惊叹  哇 好厉害 惊叹 哇塞 厉害 看到好东西惊叹时 surprised",
+      "preview": "previews/baise-maoniang/哇.jpg",
+      "imageUrl": "https://raw.githubusercontent.com/yyh-001/dsh-meme-packs/main/previews/baise-maoniang/%E5%93%87.jpg"
+    },
+    {
+      "id": "baise-maoniang/memes/work/23_jiaban.gif",
       "pack": "baise-maoniang",
       "name": "加班",
-      "file": "23_jiaban.png",
+      "file": "23_jiaban.gif",
       "tag": "work",
       "description": "白猫娘顶着黑眼圈敲笔记本，手边一杯咖啡，累瘫",
       "text": "",
@@ -34069,7 +34799,7 @@
         "深夜还在赶工时",
         "想表达打工人疲劳时"
       ],
-      "path": "memes/work/23_jiaban.png",
+      "path": "memes/work/23_jiaban.gif",
       "caption": "白猫娘顶着黑眼圈敲笔记本，手边一杯咖啡，累瘫",
       "search": "加班 白猫娘顶着黑眼圈敲笔记本，手边一杯咖啡，累瘫  加班 累 疲惫 黑眼圈 咖啡 工作 熬夜 深夜还在赶工时 想表达打工人疲劳时 work",
       "preview": "previews/baise-maoniang/加班.jpg",
